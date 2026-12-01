@@ -1,0 +1,51 @@
+PODSUMOWANIE SPOTKANIA OPERACYJNEGO
+Solaris Instalacje, Poznań, 2026-09-08, 08:32-08:59
+Uczestnicy: Tomasz Wróbel, Rafał Kubiak, Bartosz Szymański, Michał Grabowski, Karolina Mazur
+Podsumowanie przygotowane przez asystenta AI na podstawie transkrypcji. Wymaga sprawdzenia.
+
+1. SERWIS
+
+- Krzysztof Lewandowski (Bydgoszcz): pompa ciepła HP-12, brak ciepłej wody od 20 sierpnia. Klient zagroził prawnikiem i UOKiK. Rafał Kubiak jedzie do klienta 9 września autem Bartosza Szymańskiego i jeszcze dziś dzwoni do klienta.
+- Anna Kowalczyk (os. Rusa): błąd falownika E-14 lub F-14. Zgłoszenie z 1 września czekało tydzień bez odpowiedzi. Rafał Kubiak jedzie 10 września z falownikiem zastępczym INV-5 i wymienia urządzenie na miejscu. Dziś dzwoni do klientki i wyjaśnia, że gwarancja na falownik kończy się w październiku.
+- Piekarnia Złoty Kłos: klient grozi wypowiedzeniem umowy serwisowej, jeśli do 15 września nie dostanie terminu przeglądu. Rafał Kubiak do 12 września podaje konkretny termin przeglądu w ciągu dwóch tygodni. Ustalono rekompensatę: przegląd bezpłatny w tym i w przyszłym roku oraz rabat na planowaną rozbudowę instalacji o 30 kW.
+- Michał Grabowski zamawia drugi falownik zastępczy INV-5 (czas dostawy: 10 dni roboczych).
+
+2. PROJEKTY
+
+- Hotel Lawenda: etap drugi odebrany z uwagami, protokół przyszedł bez załącznika. Bartosz Szymański do 11 września odpisuje pani Sobczak: prosi o ponowne przesłanie protokołu, deklaruje naprawę rynny i przełożenie trasy kablowej. Rozmawia też z firmą Dźwig-Trans o odpowiedzialności za rynnę. Faktura za etap drugi (103 tys. zł) jest wstrzymana do zamknięcia uwag.
+- OSP Kostrzyn: instalacja odebrana, gmina prosi o numer zamówienia na fakturze. Sprawę prowadzi Beata Wiśniewska.
+
+3. ZAKUPY
+
+- Ładowarki WB-22 dla Logistyki Nord: Michał Grabowski do 11 września zamawia 6 sztuk w Inwerter Polska i potwierdza termin dostawy.
+- Reklamacja do FotoMax: 12 modułów PV-M550 z pękniętym szkłem, wartość ponad 8 tys. zł netto. Michał Grabowski składa reklamację do 17 września.
+- Drugie auto serwisowe dla Bydgoszczy: dwie oferty z LeasePro, decyzja na zarządzie w środę.
+
+4. SPRZEDAŻ
+
+- Logistyka Nord: Łukasz Dąbrowski potwierdza klientowi termin realizacji do 12 września.
+- Spółdzielnia Mieszkaniowa Jeżyce: cztery budynki, około 40 kW każdy. Karolina Mazur przygotowuje ofertę wstępną do 30 września. Wizja lokalna z Bartoszem Szymańskim w przyszłym tygodniu.
+- Nordic Freight: prośba o ofertę po angielsku na osiem ładowarek, bez terminu.
+
+5. ORGANIZACJA
+
+- Skrzynka biuro@: Rafał Kubiak z Olą Krawczyk do 9 września przegląda wiadomości z ostatnich dwóch tygodni i wpisuje każde zgłoszenie serwisowe do arkusza.
+- System zgłoszeń: Kamil Ostrowski wdroży system ticketowy do końca września.
+- Serwis w Bydgoszczy: zatwierdzono zatrudnienie dwóch nowych serwisantów. Tomasz Wróbel ustala szczegóły rekrutacji z Joanną Lis do 19 września.
+
+LISTA ZADAŃ
+
+Osoba | Zadanie | Termin
+Rafał Kubiak | Telefon do K. Lewandowskiego i A. Kowalczyk | 2026-09-08
+Rafał Kubiak | Wizyta u K. Lewandowskiego, Bydgoszcz | 2026-09-09
+Rafał Kubiak | Wizyta u A. Kowalczyk z falownikiem zastępczym | 2026-09-10
+Rafał Kubiak | Złoty Kłos: termin przeglądu i rekompensata | 2026-09-12
+Rafał Kubiak, Ola Krawczyk | Przegląd skrzynki biuro@ | 2026-09-09
+Bartosz Szymański | Odpowiedź do Hotelu Lawenda | 2026-09-11
+Michał Grabowski | Zamówienie 6 ładowarek WB-22 i potwierdzenie dostawy | 2026-09-11
+Michał Grabowski | Reklamacja do FotoMax | 2026-09-17
+Michał Grabowski | Zamówienie falownika zastępczego INV-5 | bez terminu
+Łukasz Dąbrowski | Potwierdzenie terminu dla Logistyki Nord | 2026-09-12
+Karolina Mazur | Oferta wstępna dla SM Jeżyce | 2026-09-30
+Kamil Ostrowski | Wdrożenie systemu ticketowego | 2026-09-30
+Tomasz Wróbel | Rekrutacja dwóch serwisantów do Bydgoszczy | 2026-09-19

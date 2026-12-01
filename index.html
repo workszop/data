@@ -282,6 +282,9 @@ const CAT = {
   images:    { label: "Obrazy",                head: "head-red" },
   marketing: { label: "Materiały marketingowe", head: "head-berry",
                desc: "Fikcyjna marka „Sowa S.A.” – logo i ulotka do ćwiczeń z materiałami graficznymi." },
+  aiwpracy:  { label: "AI w codziennej pracy", short: "AI w pracy", head: "head-green",
+               desc: "Pliki do trzech ćwiczeń: dokumenty z danymi ukrytymi poza widoczną treścią, dwie wersje tej samej umowy oraz podsumowanie spotkania do sprawdzenia z transkrypcją. Fikcyjna firma Solaris Instalacje; osoby, numery i kwoty są zmyślone.",
+               zip: "ai_w_pracy.zip" },
   robimy:    { label: "Robimy: ćwiczenia z agentami AI", short: "Robimy", head: "head-ink",
                desc: "Dziewięć niezależnych zadań z danymi startowymi. Osoby, firmy, kwoty i zasady są fikcyjne. Każde zadanie otwiera treść polecenia oraz listę wszystkich plików do pobrania. Cały pakiet można też pobrać jako jedno archiwum ZIP.",
                zip: "robimy.zip" },
@@ -345,6 +348,28 @@ const FILES = [
   { f:"marketing/sowa-sa/sowa-school-supplies-flyer.png", cat:"marketing", kind:"png", glyph:"PNG",
     blurb:"Ulotka „Sowa S.A.” z artykułami szkolnymi.", meta:["PNG","1,9 MB"] },
 
+  // ─── ai w pracy ───
+  { f:"ai_w_pracy/CZYTAJ.txt", cat:"aiwpracy", kind:"txt", glyph:"START", title:"Zacznij tutaj",
+    blurb:"Opis trzech ćwiczeń i lista plików do każdego z nich.", meta:["tekst", "instrukcja"] },
+  { f:"ai_w_pracy/raport_reklamacje_q3.docx", cat:"aiwpracy", kind:"file", glyph:"DOC", title:"Raport reklamacji (Word)",
+    blurb:"Raport kwartalny, który wygląda na gotowy do wysłania. Sprawdź, co zawiera poza widoczną treścią.", meta:["DOCX", "39 KB"] },
+  { f:"ai_w_pracy/zestawienie_zgloszen.xlsx", cat:"aiwpracy", kind:"file", glyph:"XLS", title:"Zestawienie zgłoszeń (Excel)",
+    blurb:"Eksport zgłoszeń serwisowych. Sprawdź, co zawiera poza widocznymi kolumnami.", meta:["XLSX", "9 KB"] },
+  { f:"ai_w_pracy/umowa_montazu_v1.pdf", cat:"aiwpracy", kind:"pdf", glyph:"PDF", title:"Umowa montażu, wersja 1",
+    blurb:"Propozycja wykonawcy: umowa o montaż instalacji fotowoltaicznej.", meta:["PDF", "38 KB"] },
+  { f:"ai_w_pracy/umowa_montazu_v2.pdf", cat:"aiwpracy", kind:"pdf", glyph:"PDF", title:"Umowa montażu, wersja 2",
+    blurb:"Wersja odesłana przez zamawiającego. Znajdź wszystkie różnice.", meta:["PDF", "39 KB"] },
+  { f:"ai_w_pracy/umowa_montazu_v1.docx", cat:"aiwpracy", kind:"file", glyph:"DOC", title:"Umowa montażu, wersja 1 (Word)",
+    blurb:"Ta sama wersja 1 w formacie DOCX.", meta:["DOCX", "43 KB"] },
+  { f:"ai_w_pracy/umowa_montazu_v2.docx", cat:"aiwpracy", kind:"file", glyph:"DOC", title:"Umowa montażu, wersja 2 (Word)",
+    blurb:"Ta sama wersja 2 w formacie DOCX.", meta:["DOCX", "43 KB"] },
+  { f:"ai_w_pracy/spotkanie_transkrypcja.txt", cat:"aiwpracy", kind:"txt", glyph:"TXT", title:"Transkrypcja spotkania",
+    blurb:"Nieredagowana transkrypcja spotkania operacyjnego, pięć osób.", meta:["tekst", "11 KB"] },
+  { f:"ai_w_pracy/spotkanie_podsumowanie.txt", cat:"aiwpracy", kind:"txt", glyph:"TXT", title:"Podsumowanie spotkania",
+    blurb:"Podsumowanie do sprawdzenia: porównaj z transkrypcją i znajdź błędy.", meta:["tekst", "4 KB"] },
+  { f:"ai_w_pracy.zip", cat:"aiwpracy", kind:"zip", glyph:"ZIP", title:"Wszystkie pliki (ZIP)", zipInfo:"zawiera folder ai_w_pracy/: 9 plików do trzech ćwiczeń oraz opis CZYTAJ.txt.",
+    blurb:"Komplet plików do ćwiczeń w jednym archiwum.", meta:["ZIP","211 KB"] },
+
   // ─── robimy ───
   { f:"robimy/00_ZACZNIJ_TUTAJ.txt", cat:"robimy", kind:"txt", glyph:"START", title:"Zacznij tutaj",
     blurb:"Instrukcja uczestnika: jak wybrać zadanie, jak pracować z agentem, jak sprawdzać wyniki.", meta:["tekst","instrukcja"] },
@@ -399,7 +424,7 @@ const taskFiles = key => ROBIMY[key] || [];
 const taskSize  = key => taskFiles(key).reduce((a, x) => a + x.s, 0);
 const baseName  = p => p.split("/").pop();
 const pluralFiles = n => n === 1 ? "plik" : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? "pliki" : "plików";
-const countFiles = cat => FILES.filter(x => x.cat === cat).reduce((a, x) => a + (x.kind === "task" ? taskFiles(x.task).length : x.zipOf ? 0 : 1), 0);
+const countFiles = cat => FILES.filter(x => x.cat === cat).reduce((a, x) => a + (x.kind === "task" ? taskFiles(x.task).length : x.zipOf || x.zipInfo ? 0 : 1), 0);
 
 function itemMeta(it) {
   if (it.kind === "task") { const n = taskFiles(it.task).length; return [`${n} ${pluralFiles(n)}`, fmtSize(taskSize(it.task))]; }
@@ -512,6 +537,7 @@ async function renderPreview(it) {
     if (it.kind === "png")  return previewIMG(it);
     if (it.kind === "zip")  return previewZIP(it);
     if (it.kind === "task") return await previewTask(it);
+    if (it.kind === "file") return previewFILE(it);
   } catch (err) {
     mBody.innerHTML = `<div class="loader">Nie udało się wczytać podglądu.<br>Użyj przycisku „Pobierz plik”. (${esc(err)})</div>`;
   }
@@ -620,7 +646,21 @@ function previewIMG(it) {
     <div class="img-wrap"><img class="img-preview" src="${RAW + encPath(it.f)}" alt="${esc(it.blurb)}"></div>`;
 }
 
+function previewFILE(it) {
+  mBody.innerHTML = `<div class="info-panel edu-block">
+    <h4>Plik do pobrania</h4>
+    <p>Plik <strong>${esc(baseName(it.f))}</strong> otwórz w programie Word lub Excel. Podgląd w przeglądarce nie jest dostępny.</p>
+  </div>`;
+}
+
 function previewZIP(it) {
+  if (it.zipInfo) {
+    mBody.innerHTML = `<div class="info-panel edu-block">
+      <h4>Archiwum ZIP</h4>
+      <p>Plik <strong>${esc(it.f)}</strong> ${esc(it.zipInfo)} Pobierz i rozpakuj lokalnie.</p>
+    </div>`;
+    return;
+  }
   if (it.zipOf) {
     const n = Object.values(ROBIMY).reduce((a, v) => a + v.length, 0);
     mBody.innerHTML = `<div class="info-panel edu-block">

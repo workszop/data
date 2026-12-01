@@ -1,0 +1,23 @@
+AI w codziennej pracy: pliki do ćwiczeń
+
+Wszystkie pliki opisują fikcyjną firmę Solaris Instalacje Sp. z o.o. Osoby,
+adresy, numery i kwoty są zmyślone.
+
+1. PRZYGOTUJ PLIK DO PRACY Z AI (wariant trudniejszy)
+   Pliki: raport_reklamacje_q3.docx, zestawienie_zgloszen.xlsx
+   Oba pliki wyglądają na gotowe do wysłania. Zanim wgrasz je do narzędzia AI,
+   sprawdź, co jeszcze zawierają poza tym, co widać na pierwszy rzut oka.
+   Zrób listę znalezionych danych i miejsc, w których były. Potem przygotuj
+   wersję, którą można bezpiecznie przekazać dalej.
+
+2. DWIE WERSJE UMOWY
+   Pliki: umowa_montazu_v1 (propozycja wykonawcy), umowa_montazu_v2 (wersja
+   odesłana przez zamawiającego); każda jako PDF i DOCX.
+   Poproś AI o tabelę różnic, paragraf po paragrafie. Oddziel zmiany istotne
+   od kosmetycznych. Każdą różnicę sprawdź w tekście obu wersji.
+
+3. PODSUMOWANIE SPOTKANIA DO SPRAWDZENIA
+   Pliki: spotkanie_transkrypcja.txt, spotkanie_podsumowanie.txt
+   Podsumowanie wygląda porządnie, ale zawiera błędy. Porównaj je
+   z transkrypcją i znajdź wszystkie. Najpierw spróbuj samodzielnie, potem
+   poproś AI o listę rozbieżności z cytatem z transkrypcji przy każdej.

@@ -47,6 +47,20 @@ Fikcyjna marka „Sowa S.A.” do ćwiczeń z materiałami graficznymi (folder `
 - [`sowa-logo-transparent.png`](https://raw.githubusercontent.com/workszop/data/main/marketing/sowa-sa/sowa-logo-transparent.png) - logo na przezroczystym tle
 - [`sowa-school-supplies-flyer.png`](https://raw.githubusercontent.com/workszop/data/main/marketing/sowa-sa/sowa-school-supplies-flyer.png) - ulotka z artykułami szkolnymi
 
+## AI w codziennej pracy
+
+Pliki do trzech ćwiczeń (folder `ai_w_pracy/`). Fikcyjna firma Solaris Instalacje; osoby, numery i kwoty są zmyślone. Opis ćwiczeń: [`CZYTAJ.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/CZYTAJ.txt).
+
+- [`ai_w_pracy.zip`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy.zip) - **wszystkie pliki w jednym archiwum**
+- [`raport_reklamacje_q3.docx`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/raport_reklamacje_q3.docx) - raport kwartalny z danymi ukrytymi poza widoczną treścią
+- [`zestawienie_zgloszen.xlsx`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/zestawienie_zgloszen.xlsx) - eksport zgłoszeń z danymi ukrytymi poza widocznymi kolumnami
+- [`umowa_montazu_v1.pdf`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/umowa_montazu_v1.pdf) - umowa o montaż instalacji PV, propozycja wykonawcy (także [`.docx`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/umowa_montazu_v1.docx))
+- [`umowa_montazu_v2.pdf`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/umowa_montazu_v2.pdf) - ta sama umowa odesłana przez zamawiającego, ze zmianami (także [`.docx`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/umowa_montazu_v2.docx))
+- [`spotkanie_transkrypcja.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/spotkanie_transkrypcja.txt) - nieredagowana transkrypcja spotkania operacyjnego
+- [`spotkanie_podsumowanie.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/spotkanie_podsumowanie.txt) - podsumowanie tego spotkania z celowymi błędami, do sprawdzenia z transkrypcją
+
+Po zmianie zawartości `ai_w_pracy/` odśwież archiwum: `zip -qr ai_w_pracy.zip ai_w_pracy`.
+
 ## Robimy: ćwiczenia z agentami AI
 
 Dziewięć niezależnych zadań z danymi startowymi (folder `robimy/`). Osoby, firmy, kwoty i zasady są fikcyjne. Każdy folder zadania zawiera polecenie `ZADANIE.txt` oraz materiały w `dane_startowe/`. Zacznij od [`00_ZACZNIJ_TUTAJ.txt`](https://raw.githubusercontent.com/workszop/data/main/robimy/00_ZACZNIJ_TUTAJ.txt); pełny spis plików: [`SPIS_PLIKOW.md`](https://raw.githubusercontent.com/workszop/data/main/robimy/SPIS_PLIKOW.md).

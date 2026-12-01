@@ -1,0 +1,95 @@
+TRANSKRYPCJA AUTOMATYCZNA (nagranie z sali konferencyjnej, Poznań)
+Spotkanie operacyjne, poniedziałek 2026-09-08, 08:32-09:41
+Uczestnicy: Tomasz Wróbel (COO), Rafał Kubiak (serwis), Bartosz Szymański (kierownik projektu), Michał Grabowski (zakupy), Karolina Mazur (sprzedaż B2B)
+Uwaga: transkrypcja nieredagowana, możliwe błędy rozpoznawania mowy.
+
+[08:32] Tomasz Wróbel: Dobra, nagrywamy? Nagrywamy. To zaczynamy, bo Karolina ma o dziesiątej klienta. Agenda standardowa: serwis, projekty, zakupy, sprzedaż. Rafał, ty pierwszy, bo wiem, że jest gorąco.
+[08:32] Rafał Kubiak: Jest gorąco. Mam w tej chwili dwadzieścia trzy otwarte zgłoszenia, z czego osiem starszych niż tydzień. I dwa, które mnie martwią najbardziej.
+[08:33] Tomasz Wróbel: Lewandowski?
+[08:33] Rafał Kubiak: Lewandowski z Bydgoszczy, tak. Pompa HP-12, brak ciepłej wody od dwudziestego sierpnia. Napisał w środę, że jak do piątku nikogo nie będzie, to prawnik i UOKiK. Piątek minął.
+[08:33] Karolina Mazur: Minął? I nikt nie pojechał?
+[08:33] Rafał Kubiak: Adam miał jechać, ale w czwartek rozłożył się bus, ten stary Ducato, i utknął w Gnieźnie u Bąka.
+[08:34] Michał Grabowski: Ducato jest już w warsztacie, będzie w środę, mówię od razu.
+[08:34] Tomasz Wróbel: Okej, ale to nie jest odpowiedź dla klienta. Rafał, kto jedzie do Lewandowskiego i kiedy?
+[08:34] Rafał Kubiak: Jadę sam. Jutro rano, wezmę auto Bartka, jeśli może.
+[08:34] Bartosz Szymański: Może, ja jutro jestem w biurze cały dzień.
+[08:35] Tomasz Wróbel: Dobra, czyli Rafał jutro, dziewiąty, Lewandowski, Bydgoszcz. I dzisiaj do niego zadzwoń, nie mail, zadzwoń i powiedz, że jedziesz.
+[08:35] Rafał Kubiak: Zadzwonię zaraz po spotkaniu.
+[08:35] Tomasz Wróbel: A drugie?
+[08:35] Rafał Kubiak: Kowalczyk, osiedle Rusa. Falownik, błąd E-14 albo F-14, nie wiemy, bo nie potrafi odczytać. Pisała pierwszego września, do dzisiaj nikt nie odpisał.
+[08:36] Rafał Kubiak: Tydzień, tak. Mail poszedł na biuro@, a Ola dopiero się uczy skrzynki i nie wiedziała, że to do mnie.
+[08:36] Tomasz Wróbel: To jest problem systemowy, wracamy do tego na koniec. Co z Kowalczyk?
+[08:36] Rafał Kubiak: E-14 na tym modelu to najczęściej izolacja, F-14 to komunikacja. Tak czy inaczej, jadę z falownikiem zastępczym i wymieniam na miejscu, potem się diagnozuje w warsztacie.
+[08:37] Michał Grabowski: Mamy jeden zastępczy INV-5 na stanie. Jeden. Jak go dasz Kowalczyk, to nie mamy nic.
+[08:37] Rafał Kubiak: To zamów drugi.
+[08:37] Michał Grabowski: Zamówię, ale Inwerter Polska ma teraz dziesięć dni roboczych na INV-5.
+[08:37] Tomasz Wróbel: Zamawiaj. Rafał, Kowalczyk kiedy?
+[08:38] Rafał Kubiak: Środa, dziesiąty. Bo jutro Bydgoszcz.
+[08:38] Tomasz Wróbel: Dobra. Ale dzisiaj oddzwoń też do niej. Dzisiaj. To dwa telefony na dzisiaj.
+[08:38] Bartosz Szymański: Mogę wtrącić coś à propos Kowalczyk? Ona ma gwarancję montażu do października, i z maila wynika, że myśli, że gramy na czas. Warto jej to wprost napisać, że gwarancja na falownik jest producenta, pięć lat, i to nie ma nic wspólnego z naszym rokiem.
+[08:39] Tomasz Wróbel: Dobra uwaga. Rafał, powiesz jej to przez telefon.
+[08:39] Tomasz Wróbel: Złoty Kłos.
+[08:39] Rafał Kubiak: No właśnie. Kłosowski napisał w niedzielę o siódmej rano, że wypowiada umowę serwisową, jak do piętnastego nie dostanie terminu. I ma rację, w kwietniu przełożyliśmy, w sierpniu... w sierpniu nie wiem, co się stało, szczerze. Chyba w grafiku był, ale nikt nie pojechał.
+[08:40] Karolina Mazur: Rafał, on planuje u nas rozbudowę o trzydzieści kilowatów. Trzydzieści. To jest ze sto tysięcy.
+[08:40] Karolina Mazur: To nie może się rozjechać przez przegląd za dziewięćset złotych.
+[08:40] Tomasz Wróbel: Zgadzam się. Rafał, do piątku, dwunastego, konkretny termin przeglądu w ciągu dwóch tygodni plus propozycja rekompensaty. Ja bym dał ten przegląd gratis i drugi w przyszłym roku też.
+[08:41] Karolina Mazur: Albo rabat na rozbudowę.
+[08:41] Tomasz Wróbel: Rabat na rozbudowę to osobna decyzja, to z Markiem. Zapiszmy jako pytanie otwarte. Na razie: przegląd gratis, termin do piątku.
+[08:41] Michał Grabowski: Przepraszam, mogę na chwilę o czymś innym? Bo mi ucieknie. Ekspres w kuchni znowu nie działa i Beata mówi, że to na mnie, a to nie jest zakupy, to jest administracja.
+[08:42] Tomasz Wróbel: Michał.
+[08:42] Tomasz Wróbel: Bartek, projekty.
+[08:42] Bartosz Szymański: Lawenda. Etap drugi odebrany z uwagami, pani Sobczak wysłała w czwartek maila z protokołem, tylko że... nie było załącznika.
+[08:43] Karolina Mazur: Do mnie przyszedł, faktycznie bez załącznika. Myślałam, że do ciebie poszedł osobno.
+[08:43] Bartosz Szymański: Nie. Więc formalnie mamy siedem dni na odpowiedź na uwagi, których nie widzieliśmy. Z rozmowy wiem, że chodzi o trasę kablową przy tarasie i o rynnę, którą podobno uszkodził podnośnik.
+[08:43] Tomasz Wróbel: Podnośnik Dźwig-Transu?
+[08:43] Bartosz Szymański: Tak. I tu jest pytanie, kto to płaci. Bo w umowie z Dźwig-Transem jest odpowiedzialność za szkody, ale oni powiedzą, że rynna była już skorodowana.
+[08:44] Tomasz Wróbel: Zapisz jako otwarte. Rynna to jakieś osiemset złotych, nie będziemy się o to bić z hotelem. Ale z Dźwig-Transem porozmawiaj.
+[08:44] Bartosz Szymański: Okej. Zadanie: do czwartku, jedenastego, odpisuję Sobczak, proszę o ponowne przesłanie protokołu i od razu deklaruję naprawę rynny i przełożenie trasy.
+[08:44] Karolina Mazur: I ważne, faktura za etap drugi jest wstrzymana, dopóki uwag nie zamkniemy. To jest sto trzydzieści tysięcy, Agnieszka o to pytała.
+[08:45] Tomasz Wróbel: Wiem, Agnieszka pytała mnie też. Dobra. Co jeszcze u ciebie?
+[08:45] Bartosz Szymański: Zając, Mosina. Prosiła o przesunięcie montażu z dwudziestego pierwszego na dwudziesty ósmy albo dziewiąty, mąż w szpitalu. Grafikowo mi to nawet pasuje, bo Grzegorz i tak ma wtedy lukę. Przełożę i potwierdzę jej jutro.
+[08:45] Tomasz Wróbel: Jutro, dziewiąty. Dobra.
+[08:46] Bartosz Szymański: I jeszcze OSP Kostrzyn odebrane, faktura poszła, tylko gmina pisze, że nie ma numeru zamówienia. To Beata ogarnia, nie moje.
+[08:46] Tomasz Wróbel: Michał, zakupy.
+[08:46] Michał Grabowski: Trzy rzeczy. Jeden: ładowarki. Logistyka Nord zaakceptowała ofertę na sześć WB-22, Łukasz mi przekazał. Chcą konkretnej daty, bo od listopada mają auta.
+[08:47] Karolina Mazur: A jaka jest realna data?
+[08:47] Michał Grabowski: Inwerter Polska ma WB-22 na stanie, mówią, że wysyłka w tydzień od zamówienia. Jak zamówię w tym tygodniu, to dostawa około dwudziestego, montaż w październiku spokojnie.
+[08:47] Tomasz Wróbel: To zamawiaj. I weź dwa więcej, na magazyn, bo Kowal z Lubonia ma teraz problem z ładowarką i może być wymiana.
+[08:48] Michał Grabowski: Osiem sztuk. Zamawiam do czwartku, potwierdzę termin dostawy do... do czwartku też.
+[08:48] Tomasz Wróbel: Karolina, jak Michał potwierdzi, ty potwierdzasz termin Nordowi. Do piątku.
+[08:48] Karolina Mazur: Okej, dwunastego. Chociaż to jest w sumie Łukasza klient.
+[08:48] Tomasz Wróbel: Łukasz jest na urlopie do piętnastego.
+[08:49] Karolina Mazur: A, faktycznie. Dobra, ja.
+[08:49] Michał Grabowski: Dwa: FotoMax. Ostatnia dostawa modułów, ta z zeszłego tygodnia, paleta była uszkodzona. Dwanaście sztuk PV-M550 z pękniętym szkłem. Kierowca podpisał, ale nasz magazynier nie zrobił zdjęć przy odbiorze.
+[08:49] Tomasz Wróbel: Ile to jest?
+[08:49] Michał Grabowski: Dwanaście razy sześćset dziewięćdziesiąt, ponad osiem tysięcy netto.
+[08:50] Tomasz Wróbel: Reklamuj. Do kiedy?
+[08:50] Michał Grabowski: Mają czternaście dni od dostawy w warunkach, dostawa była trzeciego, więc do siedemnastego. Zrobię do piętnastego, żeby mieć zapas.
+[08:50] Bartosz Szymański: A te moduły były na Lawendę etap trzeci?
+[08:50] Michał Grabowski: Nie, na Jeżyce, zapas. Spokojnie.
+[08:51] Michał Grabowski: Trzy: mamy dwie oferty na drugie auto serwisowe do Bydgoszczy, obie z LeasePro. Ale to decyzja Tomasza i Marka.
+[08:51] Tomasz Wróbel: Zapisz jako otwarte, biorę to na zarząd w środę. Bo tu jest szerszy temat: Bydgoszcz ma jednego serwisanta, Adama, i jak on wypada, to wypada cały oddział. Ja chcę drugiego serwisanta.
+[08:51] Rafał Kubiak: Ja chcę dwóch.
+[08:52] Tomasz Wróbel: Zacznijmy od jednego. Ja gadam z Joanną o rekrutacji, decyzja do dziewiętnastego.
+[08:52] Karolina Mazur: Może wcześniej? Bo sezon.
+[08:52] Tomasz Wróbel: Dziewiętnastego to jest już wcześniej niż zwykle. Karolina, sprzedaż.
+[08:53] Karolina Mazur: Jeżyce. Prezes Adamski napisał oficjalnie, cztery budynki, dachy płaskie, po jakieś czterdzieści kilowatów. Chcą oferty i pytają o prosumenta zbiorowego. Wizja lokalna kiedy chcemy.
+[08:53] Bartosz Szymański: Ja mogę na wizję w przyszłym tygodniu.
+[08:53] Karolina Mazur: Dobrze, ustalimy. Oferta wstępna do końca miesiąca, trzydziestego. To jest duży temat na wiosnę.
+[08:54] Tomasz Wróbel: Jeszcze coś?
+[08:54] Karolina Mazur: Szwedzi. Spółka matka Nordu, Nordic Freight, chcą ofertę po angielsku na osiem ładowarek. Na razie odpisałam, że przygotujemy. To jest raczej na następny rok, ale warto ich obsłużyć porządnie.
+[08:54] Tomasz Wróbel: Dobra, to nie zapisujemy jako zadanie, bo bez terminu. Chyba że chcesz.
+[08:55] Karolina Mazur: Nie, to sobie zapiszę u siebie.
+[08:55] Tomasz Wróbel: I na koniec ten temat systemowy. Mail od Kowalczyk leżał tydzień, bo poszedł na biuro@ i nikt go nie przypisał. Ola robi skrzynkę od dwóch tygodni, nie może być jedyną osobą, która o tym decyduje.
+[08:55] Rafał Kubiak: Ja bym chciał, żeby wszystko z serwisu szło do systemu. Ale nie mamy systemu, mamy arkusz.
+[08:56] Tomasz Wróbel: Kamil ma przynieść ofertę na system ticketowy, to jest na zarząd. Na razie: Rafał, przejrzysz z Olą całą skrzynkę biuro@ z ostatnich dwóch tygodni i każde zgłoszenie serwisowe trafia do arkusza. Do jutra.
+[08:56] Rafał Kubiak: Do jutra to dużo, ale dobra.
+[08:56] Bartosz Szymański: A ja bym dodał, żeby biuro@ miało autoodpowiedź z numerem telefonu serwisu. Wtedy tacy jak Kowalczyk przynajmniej wiedzą, gdzie dzwonić.
+[08:57] Tomasz Wróbel: To Kamil, dwie minuty roboty. Poproszę go dzisiaj. Nie zapisuję, sam mu powiem.
+[08:57] Michał Grabowski: A parking? Bo od września znowu nie ma gdzie stanąć, ludzie z tej firmy obok...
+[08:57] Tomasz Wróbel: Michał, parking nie dzisiaj.
+[08:58] Tomasz Wróbel: Podsumowuję, sprawdźcie, czy nic nie zgubiłem. Rafał: telefon do Lewandowskiego i Kowalczyk dzisiaj, Bydgoszcz jutro, Kowalczyk w środę, Złoty Kłos termin i rekompensata do piątku, skrzynka z Olą do jutra. Bartek: Lawenda odpowiedź do czwartku, Zając przełożenie do jutra. Michał: osiem WB-22 zamówione i termin potwierdzony do czwartku, reklamacja FotoMax do piętnastego, INV-5 zastępczy zamówić. Karolina: termin dla Nordu do piątku, oferta Jeżyce do trzydziestego. Ja: rekrutacja z Joanną do dziewiętnastego, auto i rabat dla Kłosa na zarząd.
+[08:59] Rafał Kubiak: Zgadza się.
+[08:59] Karolina Mazur: Tak. Ja lecę.
+[08:59] Tomasz Wróbel: Dzięki. Koniec nagrania.
+[09:41] [koniec pliku]
