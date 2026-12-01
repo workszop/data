@@ -1,0 +1,32 @@
+ZAPIS ROZMOWY Z CZATEM AI
+Konto: Karolina Mazur, Solaris Instalacje | 2026-10-06 | Tytuł rozmowy: "Odpowiedź dla SM Jeżyce"
+Karolina chce wysłać koledze z działu link do tej rozmowy, bo na końcu powstał dobry szablon wiadomości.
+
+[1] Karolina: Pomóż mi odpisać klientowi. Wklejam jego maila:
+"Dzień dobry, proszę o ofertę na instalacje PV na czterech budynkach przy ul. Słowackiego. Proszę dzwonić na mój prywatny numer 600 100 455, bo w biurze spółdzielni bywam rzadko. Z poważaniem, Henryk Adamski, Prezes Zarządu SM Jeżyce"
+
+[2] Czat: Oczywiście. Jaki ma być ton odpowiedzi i co chcesz w niej zawrzeć?
+
+[3] Karolina: Ton rzeczowy. Dla Twojej wiedzy: nasza marża na tym projekcie to 22%, a najniższa cena, na jaką zgodzi się zarząd, to 148 000 zł netto za budynek. Klientowi podajemy 165 000 zł. Tego oczywiście nie pisz.
+
+[4] Czat: Rozumiem. Przygotuję odpowiedź z ceną 165 000 zł netto za budynek, bez informacji o marży i cenie minimalnej.
+
+[5] Karolina: Wizję lokalną miał robić Łukasz Dąbrowski, ale jest znowu na zwolnieniu, podobno coś z kręgosłupem i nie wiadomo, kiedy wróci. Napisz, że przyjedzie Bartosz Szymański.
+
+[6] Czat: Dobrze. Proponuję termin wizji w przyszłym tygodniu. Czy mam wspomnieć o prosumencie zbiorowym?
+
+[7] Karolina: Tak. I jeszcze jedno: konkurencja, firma SunPro, dała im podobno 159 000 zł, wiem to od znajomej z ich biura. Uwzględnij to w argumentacji, ale nie wprost.
+
+[8] Czat: Oto propozycja odpowiedzi: (treść wiadomości do klienta)
+
+[9] Karolina: Świetnie. Teraz zrób z tego uniwersalny szablon odpowiedzi na zapytanie ofertowe, z polami do uzupełnienia.
+
+[10] Czat: SZABLON
+Temat: Oferta na [przedmiot] dla [nazwa klienta]
+Dzień dobry [zwrot grzecznościowy],
+dziękujemy za zapytanie z dnia [data]. Przygotujemy ofertę na [zakres] do dnia [termin].
+Aby oferta była dokładna, proponujemy wizję lokalną: [osoba], [proponowany termin].
+W ofercie uwzględnimy: [punkt 1], [punkt 2], [punkt 3].
+W razie pytań proszę o kontakt: [imię i nazwisko], [telefon służbowy].
+Z poważaniem
+[podpis]

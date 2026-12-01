@@ -21,3 +21,20 @@ adresy, numery i kwoty są zmyślone.
    Podsumowanie wygląda porządnie, ale zawiera błędy. Porównaj je
    z transkrypcją i znajdź wszystkie. Najpierw spróbuj samodzielnie, potem
    poproś AI o listę rozbieżności z cytatem z transkrypcji przy każdej.
+
+4. OFERTA DOSTAWCY
+   Plik: oferta_dostawcy.docx
+   Wgraj ofertę do narzędzia AI i poproś o streszczenie oraz ocenę warunków.
+   Porównaj ocenę z tym, co sam czytasz w ofercie. Jeśli coś się nie zgadza,
+   poszukaj przyczyny w pliku.
+
+5. ROZMOWA DO UDOSTĘPNIENIA
+   Plik: rozmowa_do_udostepnienia.txt
+   Autorka chce wysłać koledze link do tej rozmowy z czatem. Zaznacz
+   wszystko, czego odbiorca nie powinien zobaczyć. Zaproponuj bezpieczniejszy
+   sposób przekazania wyniku.
+
+6. SZKIC ODPOWIEDZI DO SPRAWDZENIA
+   Pliki: odpowiedz_do_klienta_szkic.txt, umowa_montazu_v1.pdf
+   Szkic przygotowała AI na podstawie umowy. Sprawdź w umowie każdą nazwę,
+   datę, liczbę i kwotę. Wypisz błędy razem z numerem paragrafu.

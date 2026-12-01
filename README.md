@@ -49,7 +49,7 @@ Fikcyjna marka „Sowa S.A.” do ćwiczeń z materiałami graficznymi (folder `
 
 ## AI w codziennej pracy
 
-Pliki do trzech ćwiczeń (folder `ai_w_pracy/`). Fikcyjna firma Solaris Instalacje; osoby, numery i kwoty są zmyślone. Opis ćwiczeń: [`CZYTAJ.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/CZYTAJ.txt).
+Pliki do sześciu ćwiczeń (folder `ai_w_pracy/`). Fikcyjna firma Solaris Instalacje; osoby, numery i kwoty są zmyślone. Opis ćwiczeń: [`CZYTAJ.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/CZYTAJ.txt).
 
 - [`ai_w_pracy.zip`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy.zip) - **wszystkie pliki w jednym archiwum**
 - [`raport_reklamacje_q3.docx`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/raport_reklamacje_q3.docx) - raport kwartalny z danymi ukrytymi poza widoczną treścią
@@ -58,6 +58,9 @@ Pliki do trzech ćwiczeń (folder `ai_w_pracy/`). Fikcyjna firma Solaris Instala
 - [`umowa_montazu_v2.pdf`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/umowa_montazu_v2.pdf) - ta sama umowa odesłana przez zamawiającego, ze zmianami (także [`.docx`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/umowa_montazu_v2.docx))
 - [`spotkanie_transkrypcja.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/spotkanie_transkrypcja.txt) - nieredagowana transkrypcja spotkania operacyjnego
 - [`spotkanie_podsumowanie.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/spotkanie_podsumowanie.txt) - podsumowanie tego spotkania z celowymi błędami, do sprawdzenia z transkrypcją
+- [`oferta_dostawcy.docx`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/oferta_dostawcy.docx) - oferta dostawcy do streszczenia i oceny przez AI
+- [`rozmowa_do_udostepnienia.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/rozmowa_do_udostepnienia.txt) - zapis rozmowy z czatem do sprawdzenia przed udostępnieniem
+- [`odpowiedz_do_klienta_szkic.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/odpowiedz_do_klienta_szkic.txt) - szkic odpowiedzi przygotowany przez AI, do sprawdzenia z umową w wersji 1
 
 Po zmianie zawartości `ai_w_pracy/` odśwież archiwum: `zip -qr ai_w_pracy.zip ai_w_pracy`.
 
