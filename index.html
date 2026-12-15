@@ -65,6 +65,14 @@
   .cat-desc { font-family: var(--font-sans); font-size: 15px; line-height: 1.5; color: var(--ink-2); margin: -8px 0 22px; }
   .cat-section .grid { margin-top: 0; }
   .cat-desc + .grid { margin-top: 0; }
+  .folder { margin: 26px 0 0; }
+  .folder:first-of-type { margin-top: 0; }
+  .folder.sub { margin-left: 22px; padding-left: 16px; border-left: 2px solid var(--line-2); }
+  .folder-head { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; font-family: var(--font-mono); font-size: 14px; font-weight: 600; color: var(--ink); }
+  .folder-head svg { width: 18px; height: 18px; flex: none; color: var(--ink-3); }
+  .folder-head .folder-parent { color: var(--ink-3); font-weight: 400; }
+  .folder-head .folder-n { margin-left: 6px; font-weight: 400; font-size: 12px; color: var(--ink-3); }
+  @media (max-width: 560px) { .folder.sub { margin-left: 6px; padding-left: 10px; } }
 
   /* ─── Grid of file cards ─── */
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 12px; }
@@ -277,7 +285,7 @@ const CAT = {
   aiwpracy:  { label: "AI w codziennej pracy", short: "AI w pracy", head: "head-green",
                desc: "Pliki do sześciu ćwiczeń: dokumenty z danymi ukrytymi poza widoczną treścią, dwie wersje tej samej umowy, podsumowanie spotkania do sprawdzenia z transkrypcją, oferta dostawcy do oceny, rozmowa z czatem przed udostępnieniem oraz szkic odpowiedzi do sprawdzenia z umową. Fikcyjna firma Solaris Instalacje; osoby, numery i kwoty są zmyślone.",
                zip: "ai_w_pracy.zip" },
-  energetia: { label: "ENERGETIA: zakupy energii dla gmin", short: "ENERGETIA", head: "head-yellow",
+  energetia: { folders: true, label: "ENERGETIA: zakupy energii dla gmin", short: "ENERGETIA", head: "head-yellow",
                desc: "Pliki do ćwiczeń dla handlowców firmy organizującej grupowe zakupy energii i gazu dla gmin: umowy, faktury, wykazy PPE, zużycie, spotkania i korespondencja. Fikcyjna firma ENERGETIA i Gmina Borówiec; osoby, numery, stawki i kwoty są zmyślone.",
                zip: "energetia.zip" },
   robimy:    { label: "Robimy: ćwiczenia z agentami AI", short: "Robimy", head: "head-ink",
@@ -532,9 +540,38 @@ function renderSections() {
         ${CAT[catKey].zip ? `<a class="edu-btn cat-action" href="${RAW + encPath(CAT[catKey].zip)}" download data-zip="${esc(CAT[catKey].zip)}">↓ Pobierz cały pakiet (ZIP)</a>` : ""}
       </div>${CAT[catKey].desc ? `<p class="cat-desc">${esc(CAT[catKey].desc)}</p>` : ""}<div class="grid"></div></div>`;
     const grid = sec.querySelector(".grid");
-    items.forEach(it => grid.appendChild(makeCard(it)));
+    if (CAT[catKey].folders) renderFolders(grid, items);
+    else items.forEach(it => grid.appendChild(makeCard(it)));
     sectionsEl.appendChild(sec);
   });
+}
+
+// Group cards by folder, mirroring the ZIP layout (root items such as the ZIP itself come first).
+const FOLDER_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>';
+function renderFolders(grid, items) {
+  const groups = new Map();
+  items.forEach(it => {
+    const parts = it.f.split("/");
+    const dir = parts.length > 2 ? parts.slice(1, -1).join("/") : "";
+    if (!groups.has(dir)) groups.set(dir, []);
+    groups.get(dir).push(it);
+  });
+  const host = grid.parentNode;
+  const dirs = [...groups.keys()].sort();
+  dirs.forEach(dir => {
+    if (!dir) { groups.get(dir).forEach(it => grid.appendChild(makeCard(it))); return; }
+    const segs = dir.split("/");
+    const box = document.createElement("div");
+    box.className = "folder" + (segs.length > 1 ? " sub" : "");
+    const n = groups.get(dir).length;
+    const parent = segs.length > 1 ? `<span class="folder-parent">${esc(segs.slice(0, -1).join("/"))}/</span>` : "";
+    box.innerHTML = `<h3 class="folder-head">${FOLDER_SVG}<span>${parent}${esc(segs[segs.length - 1])}/</span><span class="folder-n">${n} ${pluralFiles(n)}</span></h3><div class="grid"></div>`;
+    const g = box.querySelector(".grid");
+    groups.get(dir).forEach(it => g.appendChild(makeCard(it)));
+    host.appendChild(box);
+  });
+  if (!grid.children.length) grid.remove();
+  else grid.style.marginBottom = "26px";
 }
 
 function makeCard(it) {
