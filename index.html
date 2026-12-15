@@ -71,13 +71,16 @@
   .fbox > .folder-head { font-size: 16px; margin-bottom: 4px; }
   .fbox-meta { margin: 0 0 12px 26px; font-family: var(--font-mono); font-size: 12px; color: var(--ink-3); }
   .fbox > .grid { margin-top: 10px; }
+  .fbox .grid { grid-template-columns: repeat(auto-fill, minmax(216px, 1fr)); }
+  .fbox-task { margin: 2px 0 6px 26px; font-size: 14px; line-height: 1.45; color: var(--ink-2); }
+  .fbox-task strong { color: var(--ink); }
   .subbox { margin-top: 16px; padding: 12px 14px 14px; background: var(--paper-2); border-radius: 12px; }
   .subbox .folder-head { margin-bottom: 10px; }
   .folder-head { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; font-family: var(--font-mono); font-size: 14px; font-weight: 600; color: var(--ink); }
   .folder-head svg { width: 18px; height: 18px; flex: none; color: var(--ink-3); }
   .folder-head .folder-parent { color: var(--ink-3); font-weight: 400; }
   .folder-head .folder-n { margin-left: 6px; font-weight: 400; font-size: 12px; color: var(--ink-3); }
-  @media (max-width: 560px) { .fbox { padding: 12px 10px 14px; } .subbox { padding: 10px 8px 12px; } .fbox-meta { margin-left: 0; } }
+  @media (max-width: 560px) { .fbox { padding: 12px 10px 14px; } .subbox { padding: 10px 8px 12px; } .fbox-meta, .fbox-task { margin-left: 0; } .fbox .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); } }
 
   /* ─── Grid of file cards ─── */
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 12px; }
@@ -285,13 +288,13 @@ const CAT = {
   images:    { label: "Obrazy",                head: "head-red" },
   marketing: { label: "Materiały marketingowe", head: "head-berry",
                desc: "Fikcyjna marka „Sowa S.A.” – logo i ulotka do ćwiczeń z materiałami graficznymi." },
-  aiwpracy:  { label: "AI w codziennej pracy", short: "AI w pracy", head: "head-green",
+  aiwpracy:  { folders: true, label: "AI w codziennej pracy", short: "AI w pracy", head: "head-green",
                desc: "Pliki do sześciu ćwiczeń: dokumenty z danymi ukrytymi poza widoczną treścią, dwie wersje tej samej umowy, podsumowanie spotkania do sprawdzenia z transkrypcją, oferta dostawcy do oceny, rozmowa z czatem przed udostępnieniem oraz szkic odpowiedzi do sprawdzenia z umową. Fikcyjna firma Solaris Instalacje; osoby, numery i kwoty są zmyślone.",
                zip: "ai_w_pracy.zip" },
   energetia: { folders: true, label: "Energetia: zakupy energii dla gmin", short: "Energetia", head: "head-yellow",
                desc: "Pliki do ćwiczeń dla handlowców firmy organizującej grupowe zakupy energii i gazu dla gmin: umowy, faktury, wykazy PPE, zużycie, spotkania i korespondencja. Fikcyjna firma Energetia i Gmina Borówiec; osoby, numery, stawki i kwoty są zmyślone.",
                zip: "energetia.zip" },
-  robimy:    { label: "Robimy: ćwiczenia z agentami AI", short: "Robimy", head: "head-ink",
+  robimy:    { folders: true, label: "Robimy: ćwiczenia z agentami AI", short: "Robimy", head: "head-ink",
                desc: "Dziewięć niezależnych zadań z danymi startowymi. Osoby, firmy, kwoty i zasady są fikcyjne. Każde zadanie otwiera treść polecenia oraz listę wszystkich plików do pobrania. Cały pakiet można też pobrać jako jedno archiwum ZIP.",
                zip: "robimy.zip" },
 };
@@ -560,15 +563,30 @@ function folderTree(items) {
 const totalOf = t => t.files.length + [...t.subs.values()].reduce((a, s) => a + s.length, 0);
 const nFiles = n => `${n} ${pluralFiles(n)}`;
 const fillGrid = (g, list) => list.forEach(it => g.appendChild(makeCard(it)));
+// A Robimy task becomes its real files, so the frames mirror the ZIP.
+const EXT_KIND = { csv:"csv", txt:"txt", md:"txt", json:"txt", xlsx:"xlsx", pdf:"pdf", png:"png", jpg:"png" };
+function expandTask(it) {
+  return taskFiles(it.task).map(x => {
+    const ext = x.p.split(".").pop().toLowerCase();
+    return { f: "robimy/" + x.p, cat: it.cat, kind: EXT_KIND[ext] || "file", glyph: ext.toUpperCase(), meta: [ext.toUpperCase(), fmtSize(x.s)] };
+  });
+}
+
 function renderFolders(grid, items) {
-  const { root, tops } = folderTree(items), host = grid.parentNode;
+  const info = new Map(items.filter(it => it.kind === "task").map(it => [it.task, it]));
+  items = items.flatMap(it => it.kind === "task" ? expandTask(it) : [it]);
+  let { root, tops } = folderTree(items);
+  // Everything sits in the package's own folder (ai_w_pracy/): frame that folder.
+  if (!tops.length && root.length) { tops = [[root[0].f.split("/")[0], { files: root, subs: new Map() }]]; root = []; }
+  const host = grid.parentNode;
   fillGrid(grid, root); if (!root.length) grid.remove();
   tops.forEach(([name, t]) => {
     const subs = [...t.subs.entries()].sort((a, b) => a[0].localeCompare(b[0]));
     const meta = [t.files.length ? `${nFiles(t.files.length)} w tym folderze` : "", ...subs.map(([s, l]) => `podfolder ${s}/ (${l.length})`)].filter(Boolean).join(" · ");
     const box = document.createElement("div");
     box.className = "fbox";
-    box.innerHTML = `<h3 class="folder-head">${FOLDER_SVG}<span>${esc(name)}/</span><span class="folder-n">${nFiles(totalOf(t))}</span></h3>${subs.length ? `<p class="fbox-meta">${esc(meta)}</p>` : ""}<div class="grid"></div>`;
+    const task = info.get(name);
+    box.innerHTML = `<h3 class="folder-head">${FOLDER_SVG}<span>${esc(name)}/</span><span class="folder-n">${nFiles(totalOf(t))}</span></h3>${task ? `<p class="fbox-task"><strong>${esc(task.title)}.</strong> ${esc(task.blurb || "")}</p>` : ""}${subs.length ? `<p class="fbox-meta">${esc(meta)}</p>` : ""}<div class="grid"></div>`;
     fillGrid(box.querySelector(".grid"), t.files);
     subs.forEach(([s, list]) => {
       const sb = document.createElement("div");
@@ -582,7 +600,7 @@ function renderFolders(grid, items) {
 }
 
 // Card colour follows the file type, not the data set.
-const TYPE_HEAD = { CSV:"head-green", XLS:"head-green", DOC:"head-blue", PDF:"head-red", TXT:"head-yellow", MD:"head-yellow", PNG:"head-grape", JPG:"head-grape", ZIP:"head-ink" };
+const TYPE_HEAD = { CSV:"head-green", XLS:"head-green", DOC:"head-blue", PDF:"head-red", TXT:"head-yellow", MD:"head-yellow", PNG:"head-grape", JPG:"head-grape", JSON:"head-yellow", ZIP:"head-ink" };
 const headFor = it => it.kind === "task" ? "head-ink" : (TYPE_HEAD[it.glyph] || "head-berry");
 
 function makeCard(it) {
@@ -603,7 +621,7 @@ function makeCard(it) {
     </div>
     <div class="card-body">
       ${nameLine}
-      <p class="card-blurb">${esc(it.blurb)}</p>
+      ${it.blurb ? `<p class="card-blurb">${esc(it.blurb)}</p>` : ""}
     </div>
     <div class="card-foot"><div class="card-meta">${itemMeta(it).map(m => `<span>${esc(m)}</span>`).join("")}</div></div>`;
   return card;
