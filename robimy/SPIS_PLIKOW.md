@@ -2,7 +2,6 @@
 
 Dane do 9 zadań oraz instrukcje uczestnika. Każdy odnośnik prowadzi do pełnej ścieżki pliku.
 
-- [/home/andrzey/workshop/warsztaty/robimy/00_ZACZNIJ_TUTAJ.txt](</home/andrzey/workshop/warsztaty/robimy/00_ZACZNIJ_TUTAJ.txt>)
 - [/home/andrzey/workshop/warsztaty/robimy/01_start_projektu/ZADANIE.txt](</home/andrzey/workshop/warsztaty/robimy/01_start_projektu/ZADANIE.txt>)
 - [/home/andrzey/workshop/warsztaty/robimy/01_start_projektu/dane_startowe/kalendarz_zespolu.csv](</home/andrzey/workshop/warsztaty/robimy/01_start_projektu/dane_startowe/kalendarz_zespolu.csv>)
 - [/home/andrzey/workshop/warsztaty/robimy/01_start_projektu/dane_startowe/katalog_uslug.csv](</home/andrzey/workshop/warsztaty/robimy/01_start_projektu/dane_startowe/katalog_uslug.csv>)

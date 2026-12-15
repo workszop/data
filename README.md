@@ -49,7 +49,7 @@ Fikcyjna marka „Sowa S.A.” do ćwiczeń z materiałami graficznymi (folder `
 
 ## AI w codziennej pracy
 
-Pliki do sześciu ćwiczeń (folder `ai_w_pracy/`). Fikcyjna firma Solaris Instalacje; osoby, numery i kwoty są zmyślone. Opis ćwiczeń: [`CZYTAJ.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/CZYTAJ.txt).
+Pliki do sześciu ćwiczeń (folder `ai_w_pracy/`). Fikcyjna firma Solaris Instalacje; osoby, numery i kwoty są zmyślone.
 
 - [`ai_w_pracy.zip`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy.zip) - **wszystkie pliki w jednym archiwum**
 - [`raport_reklamacje_q3.docx`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/raport_reklamacje_q3.docx) - raport kwartalny z danymi ukrytymi poza widoczną treścią
@@ -62,11 +62,11 @@ Pliki do sześciu ćwiczeń (folder `ai_w_pracy/`). Fikcyjna firma Solaris Insta
 - [`rozmowa_do_udostepnienia.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/rozmowa_do_udostepnienia.txt) - zapis rozmowy z czatem do sprawdzenia przed udostępnieniem
 - [`odpowiedz_do_klienta_szkic.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/odpowiedz_do_klienta_szkic.txt) - szkic odpowiedzi przygotowany przez AI, do sprawdzenia z umową w wersji 1
 
-Po zmianie zawartości `ai_w_pracy/` odśwież archiwum: `zip -qr ai_w_pracy.zip ai_w_pracy -x ai_w_pracy/CZYTAJ.txt`.
+Po zmianie zawartości `ai_w_pracy/` odśwież archiwum: `zip -qr ai_w_pracy.zip ai_w_pracy`.
 
 ## ENERGETIA: zakupy energii dla gmin
 
-Pliki do ćwiczeń dla handlowców firmy organizującej grupowe zakupy energii i gazu dla gmin (folder `energetia/`). Fikcyjna firma ENERGETIA i Gmina Borówiec; osoby, numery PPE/PPG, stawki i kwoty są zmyślone i nie są odniesieniem rynkowym. Opis ćwiczeń: [`CZYTAJ.txt`](https://raw.githubusercontent.com/workszop/data/main/energetia/CZYTAJ.txt).
+Pliki do ćwiczeń dla handlowców firmy organizującej grupowe zakupy energii i gazu dla gmin (folder `energetia/`). Fikcyjna firma ENERGETIA i Gmina Borówiec; osoby, numery PPE/PPG, stawki i kwoty są zmyślone i nie są odniesieniem rynkowym.
 
 - [`energetia.zip`](https://raw.githubusercontent.com/workszop/data/main/energetia.zip) - **wszystkie pliki w jednym archiwum**
 - `01_bezpieczenstwo/` - sześć dokumentów do klasyfikacji, wykaz PPE do przygotowania, oferta konkurencji, rozmowa do udostępnienia
@@ -74,11 +74,11 @@ Pliki do ćwiczeń dla handlowców firmy organizującej grupowe zakupy energii i
 - `03_umowy/` - umowa kompleksowa na gaz, umowa sprzedaży energii, umowa na obsługę w dwóch wersjach, szkic maila do sprawdzenia
 - `04_faktury_i_dane/` - faktury (także zdjęcie), wykaz PPE, zużycie miesięczne, profil 15-minutowy, dane do kalkulatora
 
-Po zmianie zawartości `energetia/` odśwież archiwum: `zip -qr energetia.zip energetia -x energetia/CZYTAJ.txt`.
+Po zmianie zawartości `energetia/` odśwież archiwum: `zip -qr energetia.zip energetia`.
 
 ## Robimy: ćwiczenia z agentami AI
 
-Dziewięć niezależnych zadań z danymi startowymi (folder `robimy/`). Osoby, firmy, kwoty i zasady są fikcyjne. Każdy folder zadania zawiera polecenie `ZADANIE.txt` oraz materiały w `dane_startowe/`. Zacznij od [`00_ZACZNIJ_TUTAJ.txt`](https://raw.githubusercontent.com/workszop/data/main/robimy/00_ZACZNIJ_TUTAJ.txt); pełny spis plików: [`SPIS_PLIKOW.md`](https://raw.githubusercontent.com/workszop/data/main/robimy/SPIS_PLIKOW.md).
+Dziewięć niezależnych zadań z danymi startowymi (folder `robimy/`). Osoby, firmy, kwoty i zasady są fikcyjne. Każdy folder zadania zawiera polecenie `ZADANIE.txt` oraz materiały w `dane_startowe/`. Pełny spis plików: [`SPIS_PLIKOW.md`](https://raw.githubusercontent.com/workszop/data/main/robimy/SPIS_PLIKOW.md).
 
 - [`robimy.zip`](https://raw.githubusercontent.com/workszop/data/main/robimy.zip) - **cały pakiet w jednym archiwum** (136 plików)
 - [`01_start_projektu/`](https://github.com/workszop/data/tree/main/robimy/01_start_projektu) - start projektu dla klienta
@@ -91,7 +91,7 @@ Dziewięć niezależnych zadań z danymi startowymi (folder `robimy/`). Osoby, f
 - [`08_oferta_klienta/`](https://github.com/workszop/data/tree/main/robimy/08_oferta_klienta) - projekt oferty dla klienta
 - [`09_porzadek_w_plikach/`](https://github.com/workszop/data/tree/main/robimy/09_porzadek_w_plikach) - bezpieczny porządek w plikach
 
-Po zmianie zawartości `robimy/` odśwież archiwum: `zip -qr robimy.zip robimy -x robimy/00_ZACZNIJ_TUTAJ.txt`.
+Po zmianie zawartości `robimy/` odśwież archiwum: `zip -qr robimy.zip robimy`.
 
 ## Tworzenie linku do pobrania pliku
 
