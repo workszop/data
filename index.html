@@ -285,8 +285,8 @@ const CAT = {
   aiwpracy:  { label: "AI w codziennej pracy", short: "AI w pracy", head: "head-green",
                desc: "Pliki do sześciu ćwiczeń: dokumenty z danymi ukrytymi poza widoczną treścią, dwie wersje tej samej umowy, podsumowanie spotkania do sprawdzenia z transkrypcją, oferta dostawcy do oceny, rozmowa z czatem przed udostępnieniem oraz szkic odpowiedzi do sprawdzenia z umową. Fikcyjna firma Solaris Instalacje; osoby, numery i kwoty są zmyślone.",
                zip: "ai_w_pracy.zip" },
-  energetia: { folders: true, label: "ENERGETIA: zakupy energii dla gmin", short: "ENERGETIA", head: "head-yellow",
-               desc: "Pliki do ćwiczeń dla handlowców firmy organizującej grupowe zakupy energii i gazu dla gmin: umowy, faktury, wykazy PPE, zużycie, spotkania i korespondencja. Fikcyjna firma ENERGETIA i Gmina Borówiec; osoby, numery, stawki i kwoty są zmyślone.",
+  energetia: { folders: true, label: "Energetia: zakupy energii dla gmin", short: "Energetia", head: "head-yellow",
+               desc: "Pliki do ćwiczeń dla handlowców firmy organizującej grupowe zakupy energii i gazu dla gmin: umowy, faktury, wykazy PPE, zużycie, spotkania i korespondencja. Fikcyjna firma Energetia i Gmina Borówiec; osoby, numery, stawki i kwoty są zmyślone.",
                zip: "energetia.zip" },
   robimy:    { label: "Robimy: ćwiczenia z agentami AI", short: "Robimy", head: "head-ink",
                desc: "Dziewięć niezależnych zadań z danymi startowymi. Osoby, firmy, kwoty i zasady są fikcyjne. Każde zadanie otwiera treść polecenia oraz listę wszystkich plików do pobrania. Cały pakiet można też pobrać jako jedno archiwum ZIP.",
@@ -413,7 +413,7 @@ const FILES = [
   { f:"energetia/03_umowy/umowa_sprzedazy_energii_borowiec.docx", cat:"energetia", kind:"file", glyph:"DOC", title:"Umowa sprzedaży energii (Word)",
     blurb:"Ta sama umowa w formacie DOCX.", meta:["DOCX", "41 KB"] },
   { f:"energetia/03_umowy/umowa_obsluga_v1_energetia.pdf", cat:"energetia", kind:"pdf", glyph:"PDF", title:"Umowa na obsługę, wersja 1",
-    blurb:"Projekt ENERGETII wysłany do gminy.", meta:["PDF", "35 KB"] },
+    blurb:"Projekt Energetii wysłany do gminy.", meta:["PDF", "35 KB"] },
   { f:"energetia/03_umowy/umowa_obsluga_v2_gmina.pdf", cat:"energetia", kind:"pdf", glyph:"PDF", title:"Umowa na obsługę, wersja 2",
     blurb:"Wersja odesłana przez gminę z poprawkami.", meta:["PDF", "35 KB"] },
   { f:"energetia/03_umowy/umowa_obsluga_v1_energetia.docx", cat:"energetia", kind:"file", glyph:"DOC", title:"Umowa na obsługę, wersja 1 (Word)",
@@ -568,6 +568,10 @@ function renderFolders(grid, items) {
   else grid.style.marginBottom = "26px";
 }
 
+// Card colour follows the file type, not the data set.
+const TYPE_HEAD = { CSV:"head-green", XLS:"head-green", DOC:"head-blue", PDF:"head-red", TXT:"head-yellow", MD:"head-yellow", PNG:"head-grape", JPG:"head-grape", ZIP:"head-ink" };
+const headFor = it => it.kind === "task" ? "head-ink" : (TYPE_HEAD[it.glyph] || "head-berry");
+
 function makeCard(it) {
   const card = document.createElement("button");
   card.type = "button";
@@ -579,7 +583,7 @@ function makeCard(it) {
     ? `<div class="card-title">${esc(it.title)}</div><div class="card-name">${esc(baseName(it.f))}${it.kind === "task" ? "/" : ""}</div>`
     : `<div class="card-name">${esc(baseName(it.f))}</div>`;
   card.innerHTML = `
-    <div class="card-head ${CAT[it.cat].head}">
+    <div class="card-head ${headFor(it)}">
       <span class="card-chip">${esc(it.kind === "task" ? "zadanie" : it.kind)}</span>
       <span class="card-glyph">${esc(it.glyph)}</span>
       <span class="card-glyph-ghost" aria-hidden="true">${esc(it.glyph)}</span>

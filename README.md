@@ -64,9 +64,9 @@ Pliki do sześciu ćwiczeń (folder `ai_w_pracy/`). Fikcyjna firma Solaris Insta
 
 Po zmianie zawartości `ai_w_pracy/` odśwież archiwum: `zip -qr ai_w_pracy.zip ai_w_pracy`.
 
-## ENERGETIA: zakupy energii dla gmin
+## Energetia: zakupy energii dla gmin
 
-Pliki do ćwiczeń dla handlowców firmy organizującej grupowe zakupy energii i gazu dla gmin (folder `energetia/`). Fikcyjna firma ENERGETIA i Gmina Borówiec; osoby, numery PPE/PPG, stawki i kwoty są zmyślone i nie są odniesieniem rynkowym.
+Pliki do ćwiczeń dla handlowców firmy organizującej grupowe zakupy energii i gazu dla gmin (folder `energetia/`). Fikcyjna firma Energetia i Gmina Borówiec; osoby, numery PPE/PPG, stawki i kwoty są zmyślone i nie są odniesieniem rynkowym.
 
 - [`energetia.zip`](https://raw.githubusercontent.com/workszop/data/main/energetia.zip) - **wszystkie pliki w jednym archiwum**
 - `01_bezpieczenstwo/` - sześć dokumentów do klasyfikacji, wykaz PPE do przygotowania, oferta konkurencji, rozmowa do udostępnienia
