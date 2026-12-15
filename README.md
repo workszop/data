@@ -62,7 +62,7 @@ Pliki do sześciu ćwiczeń (folder `ai_w_pracy/`). Fikcyjna firma Solaris Insta
 - [`rozmowa_do_udostepnienia.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/rozmowa_do_udostepnienia.txt) - zapis rozmowy z czatem do sprawdzenia przed udostępnieniem
 - [`odpowiedz_do_klienta_szkic.txt`](https://raw.githubusercontent.com/workszop/data/main/ai_w_pracy/odpowiedz_do_klienta_szkic.txt) - szkic odpowiedzi przygotowany przez AI, do sprawdzenia z umową w wersji 1
 
-Po zmianie zawartości `ai_w_pracy/` odśwież archiwum: `zip -qr ai_w_pracy.zip ai_w_pracy`.
+Po zmianie zawartości `ai_w_pracy/` odśwież archiwum: `zip -qr ai_w_pracy.zip ai_w_pracy -x ai_w_pracy/CZYTAJ.txt`.
 
 ## ENERGETIA: zakupy energii dla gmin
 
@@ -74,7 +74,7 @@ Pliki do ćwiczeń dla handlowców firmy organizującej grupowe zakupy energii i
 - `03_umowy/` - umowa kompleksowa na gaz, umowa sprzedaży energii, umowa na obsługę w dwóch wersjach, szkic maila do sprawdzenia
 - `04_faktury_i_dane/` - faktury (także zdjęcie), wykaz PPE, zużycie miesięczne, profil 15-minutowy, dane do kalkulatora
 
-Po zmianie zawartości `energetia/` odśwież archiwum: `zip -qr energetia.zip energetia`.
+Po zmianie zawartości `energetia/` odśwież archiwum: `zip -qr energetia.zip energetia -x energetia/CZYTAJ.txt`.
 
 ## Robimy: ćwiczenia z agentami AI
 
@@ -91,7 +91,7 @@ Dziewięć niezależnych zadań z danymi startowymi (folder `robimy/`). Osoby, f
 - [`08_oferta_klienta/`](https://github.com/workszop/data/tree/main/robimy/08_oferta_klienta) - projekt oferty dla klienta
 - [`09_porzadek_w_plikach/`](https://github.com/workszop/data/tree/main/robimy/09_porzadek_w_plikach) - bezpieczny porządek w plikach
 
-Po zmianie zawartości `robimy/` odśwież archiwum: `zip -qr robimy.zip robimy`.
+Po zmianie zawartości `robimy/` odśwież archiwum: `zip -qr robimy.zip robimy -x robimy/00_ZACZNIJ_TUTAJ.txt`.
 
 ## Tworzenie linku do pobrania pliku
 
