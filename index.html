@@ -18,6 +18,9 @@
   html, body { margin: 0; padding: 0; }
   body.edu { background: var(--paper); color: var(--ink); font-family: var(--font-sans); }
 
+  /* edustyl page width: content ~70% of the viewport, no max-width caps */
+  :root { --gutter: max(clamp(16px, 4vw, 72px), min(15vw, calc((100vw - 900px) / 2))); }
+
   /* ─── Top brand bar ─── */
   .edu-header {
     position: static; width: 100%;
@@ -25,8 +28,7 @@
     border-bottom: 1px solid var(--line-2);
   }
   .edu-header-inner {
-    max-width: 1100px; margin: 0 auto;
-    padding: 8px 30px; display: flex; align-items: center; gap: 12px;
+    padding: 8px var(--gutter); display: flex; align-items: center; gap: 12px;
   }
   .edu-logo { width: 64px; height: 64px; display: block; margin-right: -6px; }
   .edu-wordmark { font-family: var(--font-display); font-weight: 700; font-size: 22px; letter-spacing: -.02em; color: var(--ink); }
@@ -40,7 +42,7 @@
   main { margin: 0; padding: 0; }
 
   /* ─── Filters: second row of the top bar, one line that scrolls sideways ─── */
-  .edu-options { max-width: 1100px; margin: 0 auto; padding: 0 30px 10px; overflow-x: auto; scrollbar-width: none; }
+  .edu-options { padding: 0 var(--gutter) 10px; overflow-x: auto; scrollbar-width: none; }
   .edu-seg { display: inline-flex; flex-wrap: nowrap; justify-content: flex-start; gap: 2px; padding: 3px; background: var(--paper-2); border-radius: var(--r-pill); }
   .edu-seg button {
     flex: none; white-space: nowrap; border: none; background: transparent; padding: 6px 12px; border-radius: var(--r-pill);
@@ -55,7 +57,7 @@
   /* Full-bleed bands: alternating stone / white, content capped in .wrap */
   .cat-section { margin: 0; padding: 52px 0 60px; border-top: 1px solid var(--line); }
   .cat-section:nth-of-type(odd) { background: var(--paper-2); }
-  .cat-section > .wrap { max-width: 1100px; margin: 0 auto; padding: 0 30px; }
+  .cat-section > .wrap { padding: 0 var(--gutter); }
   /* Section head: h2 + count, then a --line-2 rule running to the right edge (action stays last) */
   .cat-head { display: flex; align-items: center; gap: 14px; margin: 0 0 22px; }
   .cat-head::after { content: ""; order: 1; flex: 1; min-width: 24px; height: 1px; background: var(--line-2); }
@@ -206,20 +208,18 @@
 
   .loader { font-family: var(--font-mono); font-size: 12px; color: var(--ink-3); padding: 40px 26px; text-align: center; }
 
-  footer.edu-foot { max-width: 1100px; margin: 0 auto; padding: 20px 30px; border-top: 1px solid var(--line); font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-3); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  footer.edu-foot { padding: 20px var(--gutter); border-top: 1px solid var(--line); font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-3); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
 
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
   @media (max-width: 768px) {
     .cat-head { flex-wrap: wrap; }
     .cat-action { margin-left: 0; }
-    .edu-header-inner { padding: 6px 16px; }
-    .edu-options { padding: 0 16px 8px; }
+    .edu-header-inner { padding-top: 6px; padding-bottom: 6px; }
+    .edu-options { padding-bottom: 8px; }
     .edu-app-title { font-size: 15px; margin-left: 10px; padding-left: 10px; }
     .cat-section { padding: 36px 0 44px; }
-    .cat-section > .wrap { padding: 0 16px; }
     .cat-head::after { display: none; }
-    footer.edu-foot { padding: 20px 16px; }
     .modal-head, .modal-actions { padding-left: 18px; padding-right: 18px; }
     .tbl-wrap, pre.txt-preview, .info-panel, .file-list { margin-left: 18px; margin-right: 18px; }
     .pdf-wrap, .img-wrap { padding-left: 18px; padding-right: 18px; }
