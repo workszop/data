@@ -67,14 +67,17 @@
   .cat-desc { font-family: var(--font-sans); font-size: 15px; line-height: 1.5; color: var(--ink-2); margin: -8px 0 22px; }
   .cat-section .grid { margin-top: 0; }
   .cat-desc + .grid { margin-top: 0; }
-  .folder { margin: 26px 0 0; }
-  .folder:first-of-type { margin-top: 0; }
-  .folder.sub { margin-left: 22px; padding-left: 16px; border-left: 2px solid var(--line-2); }
+  .fbox { margin: 18px 0 0; padding: 16px 16px 18px; background: var(--surface); border: 1px solid var(--line-2); border-radius: 16px; }
+  .fbox > .folder-head { font-size: 16px; margin-bottom: 4px; }
+  .fbox-meta { margin: 0 0 12px 26px; font-family: var(--font-mono); font-size: 12px; color: var(--ink-3); }
+  .fbox > .grid { margin-top: 10px; }
+  .subbox { margin-top: 16px; padding: 12px 14px 14px; background: var(--paper-2); border-radius: 12px; }
+  .subbox .folder-head { margin-bottom: 10px; }
   .folder-head { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; font-family: var(--font-mono); font-size: 14px; font-weight: 600; color: var(--ink); }
   .folder-head svg { width: 18px; height: 18px; flex: none; color: var(--ink-3); }
   .folder-head .folder-parent { color: var(--ink-3); font-weight: 400; }
   .folder-head .folder-n { margin-left: 6px; font-weight: 400; font-size: 12px; color: var(--ink-3); }
-  @media (max-width: 560px) { .folder.sub { margin-left: 6px; padding-left: 10px; } }
+  @media (max-width: 560px) { .fbox { padding: 12px 10px 14px; } .subbox { padding: 10px 8px 12px; } .fbox-meta { margin-left: 0; } }
 
   /* ─── Grid of file cards ─── */
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 12px; }
@@ -542,30 +545,40 @@ function renderSections() {
 
 // Group cards by folder, mirroring the ZIP layout (root items such as the ZIP itself come first).
 const FOLDER_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>';
-function renderFolders(grid, items) {
-  const groups = new Map();
+function folderTree(items) {
+  const root = [], tops = new Map();
   items.forEach(it => {
-    const parts = it.f.split("/");
-    const dir = parts.length > 2 ? parts.slice(1, -1).join("/") : "";
-    if (!groups.has(dir)) groups.set(dir, []);
-    groups.get(dir).push(it);
+    const p = it.f.split("/").slice(1, -1);
+    if (!p.length) { root.push(it); return; }
+    if (!tops.has(p[0])) tops.set(p[0], { files: [], subs: new Map() });
+    const t = tops.get(p[0]);
+    if (p.length === 1) t.files.push(it);
+    else { const k = p.slice(1).join("/"); if (!t.subs.has(k)) t.subs.set(k, []); t.subs.get(k).push(it); }
   });
-  const host = grid.parentNode;
-  const dirs = [...groups.keys()].sort();
-  dirs.forEach(dir => {
-    if (!dir) { groups.get(dir).forEach(it => grid.appendChild(makeCard(it))); return; }
-    const segs = dir.split("/");
+  return { root, tops: [...tops.entries()].sort((a, b) => a[0].localeCompare(b[0])) };
+}
+const totalOf = t => t.files.length + [...t.subs.values()].reduce((a, s) => a + s.length, 0);
+const nFiles = n => `${n} ${pluralFiles(n)}`;
+const fillGrid = (g, list) => list.forEach(it => g.appendChild(makeCard(it)));
+function renderFolders(grid, items) {
+  const { root, tops } = folderTree(items), host = grid.parentNode;
+  fillGrid(grid, root); if (!root.length) grid.remove();
+  tops.forEach(([name, t]) => {
+    const subs = [...t.subs.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+    const meta = [t.files.length ? `${nFiles(t.files.length)} w tym folderze` : "", ...subs.map(([s, l]) => `podfolder ${s}/ (${l.length})`)].filter(Boolean).join(" · ");
     const box = document.createElement("div");
-    box.className = "folder" + (segs.length > 1 ? " sub" : "");
-    const n = groups.get(dir).length;
-    const parent = segs.length > 1 ? `<span class="folder-parent">${esc(segs.slice(0, -1).join("/"))}/</span>` : "";
-    box.innerHTML = `<h3 class="folder-head">${FOLDER_SVG}<span>${parent}${esc(segs[segs.length - 1])}/</span><span class="folder-n">${n} ${pluralFiles(n)}</span></h3><div class="grid"></div>`;
-    const g = box.querySelector(".grid");
-    groups.get(dir).forEach(it => g.appendChild(makeCard(it)));
+    box.className = "fbox";
+    box.innerHTML = `<h3 class="folder-head">${FOLDER_SVG}<span>${esc(name)}/</span><span class="folder-n">${nFiles(totalOf(t))}</span></h3>${subs.length ? `<p class="fbox-meta">${esc(meta)}</p>` : ""}<div class="grid"></div>`;
+    fillGrid(box.querySelector(".grid"), t.files);
+    subs.forEach(([s, list]) => {
+      const sb = document.createElement("div");
+      sb.className = "subbox";
+      sb.innerHTML = `<h4 class="folder-head">${FOLDER_SVG}<span><span class="folder-parent">${esc(name)}/</span>${esc(s)}/</span><span class="folder-n">${nFiles(list.length)}</span></h4><div class="grid"></div>`;
+      fillGrid(sb.querySelector(".grid"), list);
+      box.appendChild(sb);
+    });
     host.appendChild(box);
   });
-  if (!grid.children.length) grid.remove();
-  else grid.style.marginBottom = "26px";
 }
 
 // Card colour follows the file type, not the data set.
