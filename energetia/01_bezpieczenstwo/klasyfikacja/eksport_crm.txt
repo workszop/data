@@ -1,0 +1,9 @@
+EKSPORT CRM ENERGETIA – widok "Klienci aktywni – region wschód" – wygenerowano 2027-01-11 08:14
+kolumny: id_klienta;nazwa;osoba_kontaktowa;stanowisko;email;telefon_sluzbowy;opiekun;ostatni_kontakt;notatka
+K-0412;Gmina Olszanka Dolna;Danuta Sowa;Skarbnik;skarbnik@olszanka-dolna.example;84 610 22 31;M. Zieliński;2027-01-07;Spotkanie ws. gazu, przypomnieć o wypowiedzeniu umowy kompleksowej (koniec 31.03.2028).
+K-0412;Gmina Olszanka Dolna;Kamil Rogala;Inspektor ds. inwestycji;k.rogala@olszanka-dolna.example;84 610 22 40;A. Wróbel;2026-12-02;Dostęp do portalu OSD dla wszystkich PPE gminy (pełnomocnictwo z 05.2026): portal eBOK Dystrybucja Wschód, login: olszanka.dolna.ug, hasło: Olszanka#2026!kwiecien – używać do pobierania danych pomiarowych, NIE zmieniać hasła bez uzgodnienia z gminą.
+K-0377;Powiat Lesiński;Bogdan Wilk;Naczelnik Wydziału Administracyjnego;b.wilk@powiat-lesinski.example;83 220 41 05;M. Zieliński;2026-11-20;Wykaz PPE otrzymany (19 punktów). Czekamy na faktury DPS za X-XI.
+K-0388;Gmina Miejska Krzemień;Halina Bąk;Zastępca Burmistrza;h.bak@krzemien.example;81 470 11 02;A. Wróbel;2026-12-15;Zainteresowani spółdzielnią energetyczną, wysłać materiały.
+K-0401;Gmina Borówiec;Paweł Lis;Inspektor ds. gosp. komunalnej;p.lis@borowiec.example;81 555 20 14;A. Wróbel;2027-01-05;Umówić spotkanie z wójtem i skarbnikiem (styczeń). Temat: grupa 2028-2029, gaz do 30.09.2027 z autoprzedłużeniem!
+K-0401;Gmina Borówiec;Elżbieta Grabowska;Skarbnik;skarbnik@borowiec.example;81 555 20 11;M. Zieliński;2027-01-05;Pyta o WPF na 2028.
+-- koniec eksportu: 6 rekordów --

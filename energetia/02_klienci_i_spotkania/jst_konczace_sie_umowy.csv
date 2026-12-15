@@ -1,0 +1,28 @@
+nazwa,typ,wojewodztwo,liczba_PPE,wolumen_MWh_rok,sprzedawca,cena_zl_MWh_netto,tryb_zakupu,data_zawarcia,umowa_do,zrodlo
+Gmina Borówiec,gmina wiejska,lubelskie,42,1950,Elektra Obrót S.A.,589.00,samodzielny przetarg,2025-11-28,2027-12-31,BZP-fikcyjny 2025/BZP 00561234
+Gmina Jaworzyn,gmina wiejska,lubelskie,38,1240,Amperis Energia S.A.,596.00,samodzielny przetarg,2025-12-03,2027-12-31,BZP-fikcyjny 2025/BZP 00577102
+Gmina Olszanka Dolna,gmina wiejska,lubelskie,31,1155,Nordprąd sp. z o.o.,645.90,grupa zakupowa,2026-10-21,2028-12-31,BZP-fikcyjny 2026/BZP 00390211
+Powiat Lesiński,powiat,lubelskie,19,1672,Lumen Obrót S.A.,603.50,samodzielny przetarg,2025-12-10,2027-12-31,BZP-fikcyjny 2025/BZP 00580455
+Gmina Miejska Krzemień,gmina miejska,podkarpackie,214,8920,Elektra Obrót S.A.,638.20,samodzielny przetarg,2026-05-28,30.06.2027,BZP-fikcyjny 2026/BZP 00211870
+Gmina Strużki,gmina wiejska,lubelskie,22,640,Amperis Energia S.A.,596.00,grupa zakupowa,2025-12-03,2027-12-31,BZP-fikcyjny 2025/BZP 00577102
+Gmina Bielany Małe,gmina wiejska,lubelskie,25,710,Amperis Energia S.A.,596.00,grupa zakupowa,2025-12-03,2027-12-31,BZP-fikcyjny 2025/BZP 00577102
+Gmina Wierzbno Górne,gmina miejsko-wiejska,świętokrzyskie,66,2480,Prądex Handel sp. z o.o.,711.10,zamówienie z wolnej ręki,2026-12-20,2027-03-31,BZP-fikcyjny 2026/BZP 00702931
+Gmina Rudnik Szlachecki,gmina wiejska,podkarpackie,29,870,Nordprąd sp. z o.o.,607.30,grupa zakupowa,2025-11-14,2027-12-31,BZP-fikcyjny 2025/BZP 00549900
+Gmina Miasto Lesin,gmina miejska,lubelskie,118,4310,Lumen Obrót S.A.,652.40,samodzielny przetarg,2026-11-30,2028-12-31,BZP-fikcyjny 2026/BZP 00655120
+Gmina Kosów Mały,gmina wiejska,mazowieckie,34,990,Elektra Obrót S.A.,612.00,samodzielny przetarg,2025-12-18,2027/12/31,BZP-fikcyjny 2025/BZP 00591377
+Powiat Gródecki,powiat,podlaskie,27,2140,Prądex Handel sp. z o.o.,661.80,grupa zakupowa,2026-12-09,2028-12-31,BZP-fikcyjny 2026/BZP 00688045
+Gmina Zabłocie Nowe,gmina miejsko-wiejska,mazowieckie,72,2950,Amperis Energia S.A.,579.70,grupa zakupowa,2025-10-30,2027-09-30,BZP-fikcyjny 2025/BZP 00498812
+Gmina Sosnowa Wola,gmina wiejska,świętokrzyskie,19,520,Elektra Obrót S.A.,689.20,zamówienie z wolnej ręki,2026-06-25,31 grudnia 2027,BZP-fikcyjny 2026/BZP 00310066
+Gmina Dębowiec Mały,gmina wiejska,podkarpackie,33,1010,Nordprąd sp. z o.o.,621.00,samodzielny przetarg,2024-11-29,2026-12-31,BZP-fikcyjny 2024/BZP 00612003
+Gmina Krasne Pole,gmina wiejska,lubelskie,27,760,Lumen Obrót S.A.,603.50,grupa zakupowa,2025-12-10,2027-12-31,BZP-fikcyjny 2025/BZP 00580455
+Powiat Lesiński,powiat,lubelskie,19,1672,Lumen Obrót S.A.,603.50,samodzielny przetarg,2025-12-10,2027-12-31,BZP-fikcyjny 2025/BZP 00580455
+Gmina Miejska Zawada,gmina miejska,podlaskie,156,6870,Prądex Handel sp. z o.o.,649.30,samodzielny przetarg,2026-09-30,2028-09-30,BZP-fikcyjny 2026/BZP 00501877
+Gmina Topola,gmina wiejska,mazowieckie,24,680,Amperis Energia S.A.,625.60,samodzielny przetarg,2025-12-22,2027-12-31,BZP-fikcyjny 2025/BZP 00599214
+Gmina Brzozów Leśny,gmina wiejska,lubelskie,30,905,Elektra Obrót S.A.,589.00,grupa zakupowa,2025-11-28,2027-12-31,BZP-fikcyjny 2025/BZP 00561234
+Powiat Kamionecki,powiat,świętokrzyskie,41,3120,Nordprąd sp. z o.o.,598.90,samodzielny przetarg,2025-12-15,2027-12-31,BZP-fikcyjny 2025/BZP 00586630
+Gmina Łęgi,gmina wiejska,podlaskie,21,590,Lumen Obrót S.A.,668.00,samodzielny przetarg,2026-12-18,2029-12-31,BZP-fikcyjny 2026/BZP 00699301
+Gmina Olchowiec,gmina miejsko-wiejska,podkarpackie,58,2210,Elektra Obrót S.A.,589.00,grupa zakupowa,2025-11-28,2027-12-31,BZP-fikcyjny 2025/BZP 00561234
+Gmina Stare Sioło,gmina wiejska,lubelskie,26,740,Amperis Energia S.A.,627.10,samodzielny przetarg,2026-03-12,2027-12-31,BZP-fikcyjny 2026/BZP 00144587
+Gmina Wilkowo,gmina wiejska,mazowieckie,36,1120,Prądex Handel sp. z o.o.,702.50,zamówienie z wolnej ręki,2026-12-28,2027-06-30,BZP-fikcyjny 2026/BZP 00710442
+Gmina Pogórze,gmina wiejska,podkarpackie,28,830,Nordprąd sp. z o.o.,607.30,grupa zakupowa,2025-11-14,2027-12-31,BZP-fikcyjny 2025/BZP 00549900
+Gm. Topola,gmina wiejska,mazowieckie,24,680,Amperis Energia S.A.,625.60,samodzielny przetarg,2025-12-22,2027-12-31,BZP-fikcyjny 2025/BZP 00599214

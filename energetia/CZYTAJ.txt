@@ -1,0 +1,36 @@
+ENERGETIA: pliki do ćwiczeń
+
+Wszystkie pliki są fikcyjne. ENERGETIA, Gmina Borówiec, inne gminy, osoby,
+firmy, numery PPE/PPG, stawki i ceny są zmyślone. Stawki mają realistyczny
+rząd wielkości, ale nie są stawkami żadnego sprzedawcy ani OSD.
+Numer slajdu w nawiasie odnosi się do prezentacji ze szkolenia.
+
+01_bezpieczenstwo
+  klasyfikacja/                   sześć dokumentów: co można wprowadzić do AI i do którego narzędzia? (sl. 80)
+  wykaz_ppe_do_anonimizacji.xlsx  przygotuj plik do pracy z AI; wariant trudniejszy: dane poza widoczną treścią (sl. 81)
+  oferta_konkurencji.docx         poproś AI o ocenę oferty i sprawdź ją samodzielnie (sl. 82)
+  rozmowa_do_udostepnienia.txt    co sprawdzić przed wysłaniem linku do rozmowy (sl. 83)
+
+02_klienci_i_spotkania
+  rozmowcy_i_obiekcje.md          rozmowa ze sceptyczną skarbnik, gotowy prompt (sl. 78)
+  maile_klientow.md               trudne wiadomości od klientów z kontekstem (sl. 89, 91)
+  transkrypcja_spotkanie_borowiec.txt  spotkanie w urzędzie gminy (sl. 100, 104)
+  podsumowanie_spotkania.md       podsumowanie tego spotkania do sprawdzenia z transkrypcją (sl. 101)
+  jst_konczace_sie_umowy.csv      lista JST i ich umów, np. do planowania kontaktów
+
+03_umowy
+  umowa_kompleksowa_gaz_borowiec  umowa na gaz: terminy, wypowiedzenie, przedłużenie, kary (sl. 100, 102)
+  umowa_sprzedazy_energii_borowiec  umowa sprzedaży energii elektrycznej
+  umowa_obsluga_v1_energetia      nasza umowa na obsługę (sl. 94, 101)
+  umowa_obsluga_v2_gmina          ta sama umowa odesłana przez gminę z poprawkami (sl. 101, 103)
+  szkic_odpowiedzi_do_skarbnika.md  szkic maila od AI do sprawdzenia z umową na gaz (sl. 92)
+
+04_faktury_i_dane
+  faktury/                        faktury za energię i gaz, jedna jako zdjęcie (sl. 93, 108)
+  wykaz_ppe_borowiec.xlsx         wykaz PPE od gminy przed przetargiem (sl. 109, 110)
+  zuzycie_miesieczne_2026_borowiec.xlsx  zużycie, moc i energia bierna za 2026 r. (sl. 110, 111, 113)
+  profil_15min_SUW_2026.csv       profil 15-minutowy stacji uzdatniania wody (sl. 112)
+  kalkulator_dane_wejsciowe.xlsx  założenia do kalkulatora budżetu na energię (sl. 115)
+
+Zasada we wszystkich ćwiczeniach: poproś AI o wynik, a potem sprawdź go
+w pliku źródłowym. Liczby, daty i paragrafy sprawdzaj samodzielnie.

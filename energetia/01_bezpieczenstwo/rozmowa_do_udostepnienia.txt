@@ -1,0 +1,44 @@
+Czat: "Borówiec – odpowiedź do skarbnik ws. ceny"   |   narzędzie: asystent AI (konto prywatne)   |   12.01.2027
+Udostępnianie: [ Utwórz link publiczny ]
+
+--------------------------------------------------------------------------------
+Ty:
+Cześć, pomóż mi napisać maila do skarbnik Gminy Borówiec, Elżbiety Grabowskiej. Kontekst: teraz płacą w Elektra Obrót 589 zł/MWh netto za energię (C21, oczyszczalnia strefowo 569-612), umowa do 31.12.2027. My bierzemy 3,20 zł/MWh za obsługę, mogę dać 10% rabatu jeśli podpiszą do 28 lutego, a Duda zgodził się max do 12%. Ona chce 15% i jeszcze gwarancję, że w przetargu wyjdzie taniej niż teraz. Takiej gwarancji nie dajemy.
+
+--------------------------------------------------------------------------------
+Asystent:
+Jasne. Oto propozycja maila:
+
+Szanowna Pani Skarbnik,
+dziękuję za rozmowę z 12 stycznia. Rozumiem, że dla Gminy najważniejsza jest przewidywalność wydatków w 2028 r. ...
+[treść maila, ok. 200 słów]
+
+Czy mam dodać informację o rabacie?
+
+--------------------------------------------------------------------------------
+Ty:
+Tak, ale napisz, że 10% to wszystko, co mogę zrobić (nie wspominaj o 12%). I dodaj, że w razie pytań może dzwonić do mnie albo ja zadzwonię do niej na komórkę 512 330 784 – dała mi prywatny numer, bo w urzędzie nie odbiera.
+
+--------------------------------------------------------------------------------
+Asystent:
+Zaktualizowany fragment:
+"... Możemy zaproponować rabat 10% od wynagrodzenia przy podpisaniu umowy do 28 lutego 2027 r. To maksymalny poziom, jaki możemy zaoferować ..."
+
+--------------------------------------------------------------------------------
+Ty:
+Super. Jeszcze jedno, na marginesie: jak z nią rozmawiać? Między nami – ona jest bardzo trudna, wszystko podważa, a wójt Mazur jej się boi i robi, co ona powie. Do tego Lis z ZGK jest leniwy, od dwóch tygodni nie odesłał wykazu PPE. Kolejna sprawa: oczyszczalnia płaci ok. 4 800 zł miesięcznie za energię bierną (PPE 590543526018159081), a oni nawet tego nie zauważyli – to dobry haczyk, żeby ich przekonać.
+
+--------------------------------------------------------------------------------
+Asystent:
+Kilka wskazówek do rozmowy ze sceptycznym skarbnikiem:
+1. Zaczynaj od liczb, nie od korzyści ogólnych ...
+2. Pokaż ryzyka braku decyzji (np. automatyczne przedłużenie umowy gazowej) ...
+3. Energię bierną przedstaw jako konkretną, sprawdzalną kwotę z faktur ...
+
+--------------------------------------------------------------------------------
+Ty:
+Dzięki! Wyślę Ci jeszcze konkurencyjną ofertę EnergoGrupy, którą wójt dostał, porównaj z naszą. [załącznik: oferta_energogrupa_borowiec.docx]
+
+--------------------------------------------------------------------------------
+Ty (notatka do siebie, przed udostępnieniem):
+Udostępnię ten czat Ani Wróbel linkiem, żeby wiedziała, co ustaliłem, i mogła dokończyć maila jutro.
