@@ -250,7 +250,6 @@
     </div>
     <div class="modal-actions">
       <a class="edu-btn" id="m-download" href="#" download>↓ Pobierz plik</a>
-      <a class="edu-btn edu-btn-ghost" id="m-raw" href="#" target="_blank" rel="noopener">Otwórz na GitHubie</a>
       <span style="flex:1"></span>
       <span class="card-meta" id="m-meta" style="padding:0;"></span>
     </div>
@@ -261,8 +260,6 @@
 <script>
 // ─── Constants ───
 const RAW  = "https://raw.githubusercontent.com/workszop/data/main/";
-const BLOB = "https://github.com/workszop/data/blob/main/";
-const TREE = "https://github.com/workszop/data/tree/main/";
 const XLSX_CDN = "https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js";
 const TXT_LIMIT = 6000;
 const TABLE_ROWS = 26;
@@ -347,8 +344,6 @@ const FILES = [
     blurb:"Ulotka „Sowa S.A.” z artykułami szkolnymi.", meta:["PNG","1,9 MB"] },
 
   // ─── ai w pracy ───
-  { f:"ai_w_pracy/CZYTAJ.txt", cat:"aiwpracy", kind:"txt", glyph:"START", title:"Zacznij tutaj",
-    blurb:"Opis trzech ćwiczeń i lista plików do każdego z nich.", meta:["tekst", "instrukcja"] },
   { f:"ai_w_pracy/raport_reklamacje_q3.docx", cat:"aiwpracy", kind:"file", glyph:"DOC", title:"Raport reklamacji (Word)",
     blurb:"Raport kwartalny, który wygląda na gotowy do wysłania. Sprawdź, co zawiera poza widoczną treścią.", meta:["DOCX", "39 KB"] },
   { f:"ai_w_pracy/zestawienie_zgloszen.xlsx", cat:"aiwpracy", kind:"file", glyph:"XLS", title:"Zestawienie zgłoszeń (Excel)",
@@ -375,8 +370,6 @@ const FILES = [
     blurb:"Komplet plików do ćwiczeń w jednym archiwum.", meta:["ZIP","248 KB"] },
 
   // ─── energetia ───
-  { f:"energetia/CZYTAJ.txt", cat:"energetia", kind:"txt", glyph:"START", title:"Zacznij tutaj",
-    blurb:"Opis plików i ćwiczeń, z numerami slajdów ze szkolenia.", meta:["tekst", "2 KB"] },
   { f:"energetia/01_bezpieczenstwo/klasyfikacja/ogloszenie_przetargu_gmina_jaworzyn.md", cat:"energetia", kind:"txt", glyph:"MD", title:"Klasyfikacja: ogłoszenie przetargu",
     blurb:"Dokument 1 z 6. Co można wprowadzić do AI i do którego narzędzia?", meta:["tekst", "3 KB"] },
   { f:"energetia/01_bezpieczenstwo/klasyfikacja/szablon_maila_powitalnego.docx", cat:"energetia", kind:"file", glyph:"DOC", title:"Klasyfikacja: szablon maila (Word)",
@@ -451,8 +444,6 @@ const FILES = [
     blurb:"Komplet plików do ćwiczeń w jednym archiwum.", meta:["ZIP","1,0 MB"] },
 
   // ─── robimy ───
-  { f:"robimy/00_ZACZNIJ_TUTAJ.txt", cat:"robimy", kind:"txt", glyph:"START", title:"Zacznij tutaj",
-    blurb:"Instrukcja uczestnika: jak wybrać zadanie, jak pracować z agentem, jak sprawdzać wyniki.", meta:["tekst","instrukcja"] },
   { f:"robimy/01_start_projektu", cat:"robimy", kind:"task", glyph:"01", title:"Start projektu dla klienta", task:"01_start_projektu",
     blurb:"Zbierz ustalenia z korespondencji i przygotuj dokumenty potrzebne do rozpoczęcia projektu." },
   { f:"robimy/02_wydatki_podrozy", cat:"robimy", kind:"task", glyph:"02", title:"Rozliczenie wydatków z podróży", task:"02_wydatki_podrozy",
@@ -493,7 +484,6 @@ const mName      = document.getElementById("m-name");
 const mBlurb     = document.getElementById("m-blurb");
 const mMeta      = document.getElementById("m-meta");
 const mDownload  = document.getElementById("m-download");
-const mRaw       = document.getElementById("m-raw");
 const mClose     = document.getElementById("m-close");
 
 // ─── Helpers ───
@@ -582,13 +572,9 @@ function openModal(it) {
   if (isTask) {
     mDownload.hidden = true;
     mDownload.removeAttribute("href");
-    mRaw.href = TREE + encPath(it.f);
-    mRaw.textContent = "Otwórz folder na GitHubie";
   } else {
     mDownload.hidden = false;
     mDownload.href = RAW + encPath(it.f);
-    mRaw.href = BLOB + encPath(it.f);
-    mRaw.textContent = "Otwórz na GitHubie";
   }
   mBody.innerHTML = `<div class="loader">Wczytywanie podglądu…</div>`;
   overlay.classList.add("open");
