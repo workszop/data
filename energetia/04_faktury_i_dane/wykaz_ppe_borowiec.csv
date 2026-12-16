@@ -1,0 +1,43 @@
+﻿Lp.;Jednostka;Adres punktu poboru;Kod pocztowy;Miejscowość;Numer PPE;OSD;Grupa taryfowa;Moc umowna [kW];Szacowane zużycie roczne [MWh];Obecny sprzedawca;Umowa do
+1;Urząd Gminy Borówiec;ul. Główna 12;21-347;Borówiec;590543199351819099;Dystrybucja Wschód S.A.;C21;60;96,3;Elektra Obrót S.A.;31.12.2027
+2;Szkoła Podstawowa w Borówcu;ulica Szkolna 3;21-347;Borówiec;590543810634036384;Dystrybucja Wschód S.A.;C21;70;111,7;Elektra Obrót S.A.;31.12.2027
+3;Szkoła Podstawowa w Borówcu – hala sportowa;ul. Szkolna 3a;21-347;Borówiec;590543779718602191;Dystrybucja Wschód S.A.;C12a;40;57,9;Elektra Obrót S.A.;31.12.2027
+4;Szkoła Podstawowa w Dąbkach;Dąbki 41;21-348;Dąbki;590543378657975436;Dystrybucja Wschód S.A.;C21;50;39,1;Elektra Obrót S.A.;31.12.2027
+5;Zespół Szkół w Kamionce;ul. Leśna 7;21-349;Kamionka;590543913909960305;Dystrybucja Wschód S.A.;C21;90;86,0;Elektra Obrót S.A.;31.12.2027
+6;Przedszkole Gminne w Borówcu;ul. Ogrodowa 5;21-347;Borówiec;590543792667156867;Dystrybucja Wschód S.A.;C12a;25;32,6;Elektra Obrót S.A.;31.12.2027
+7;Gminny Ośrodek Kultury;ul. Główna 14;21-347;Borówiec;80185906846563212233;Dystrybucja Wschód S.A.;C21;45;47,5;Elektra Obrót S.A.;31.12.2027
+8;GOK – Filia biblioteczna w Dąbkach;Dąbki 39;21-348;Dąbki;590543268044931148;Dystrybucja Wschód S.A.;C11;8;3,1;Elektra Obrót S.A.;31.12.2027
+9;Świetlica wiejska w Stawach;Stawy 18;21-349;Stawy;59054353429298976;Dystrybucja Wschód S.A.;C11;10;2,6;Elektra Obrót S.A.;31.12.2027
+10;Świetlica wiejska w Zagórzu;Zagórze 7;21-348;Zagórze;590543562349755448;Dystrybucja Wschód S.A.;C11;10;2,9;Elektra Obrót S.A.;31.12.2027
+11;Ośrodek zdrowia (budynek gminny);ul. Kościelna 2;21-347;Borówiec;590543903464302177;Dystrybucja Wschód S.A.;;25;28,5;Elektra Obrót S.A.;31.12.2027
+12;Cmentarz komunalny;ul. Cmentarna 1;21-347;Borówiec;590543425445611790;Dystrybucja Wschód S.A.;C11;5;1,3;Elektra Obrót S.A.;31.12.2027
+13;OSP Borówiec – remiza;ul. Strażacka 1;21-347;Borówiec;590543546033474846;Dystrybucja Wschód S.A.;C11;15;4,6;Elektra Obrót S.A.;31.12.2027
+14;OSP Dąbki – remiza;Dąbki 12;21-348;Dąbki;590543824628194820;Dystrybucja Wschód S.A.;C21;45;2,4;Elektra Obrót S.A.;31.12.2027
+15;OSP Kamionka – remiza;ul. Polna 4;21-394;Kamionka;590543067594700781;Dystrybucja Wschód S.A.;C11;12;3,2;Elektra Obrót S.A.;31.12.2027
+16;OSP Lipniak – remiza;Lipniak 22;21-347;Lipniak;590543573743019494;Dystrybucja Wschód S.A.;C11;12;2,1;Elektra Obrót S.A.;31.12.2027
+17;ZGK – oczyszczalnia ścieków;ul. Nadrzeczna 30;21-347;Borówiec;590543526018159081;Dystrybucja Wschód S.A.;B23;180;787,6;Elektra Obrót S.A.;31.12.2027
+18;ZGK – stacja uzdatniania wody;ul. Wodna 2;21-349;Kamionka;590543301661318609;Dystrybucja Wschód S.A.;C22a;40;181,9;Elektra Obrót S.A.;31.12.2027
+19;ZGK – hydrofornia Zagórze;Zagórze 50;21-348;Zagórze;590543302377733564;Dystrybucja Wschód S.A.;C21;45;58200;Elektra Obrót S.A.;31.12.2027
+20;ZGK – przepompownia ścieków P1;Dąbki, dz. nr 214/3;21-348;Dąbki;590543417599896215;Dystrybucja Wschód S.A.;C11;12;13,9;Elektra Obrót S.A.;31.12.2027
+21;ZGK – przepompownia ścieków P2;ul. Łąkowa 9;21-349;Kamionka;590543417599896215;Dystrybucja Wschód S.A.;C12a;15;16,8;Elektra Obrót S.A.;31.12.2027
+22;ZGK – przepompownia ścieków P3;Lipniak, dz. nr 88;21-347;Lipnak;590543400308694561;Dystrybucja Wschód S.A.;C11;10;9,1;Elektra Obrót S.A.;31.12.2027
+23;ZGK – baza i warsztat;ul. Przemysłowa 6;21-347;Borówiec;590543455839112923;Dystrybucja Wschód S.A.;C12b;;21,9;Elektra Obrót S.A.;31.12.2027
+24;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-01, ul. Główna (słup nr 14);21-347;Borówiec;590543781423040953;Dystrybucja Wschód S.A.;C11o;6;19,8;Elektra Obrót S.A.;31.12.2027
+25;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-02, ul. Szkolna / ul. Ogrodowa;21-347;Borówiec;590543429596987377;Dystrybucja Wschód S.A.;C11o;6;20,1;Elektra Obrót S.A.;31.12.2027
+26;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-03, ul. Kościelna;21-347;Borówiec;590543383014628245;Dystrybucja Wschód S.A.;C11o;6;18,5;Elektra Obrót S.A.;31.12.2027
+27;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-04, ul. Nadrzeczna;21-347;Borówiec;590543351996574805;Dystrybucja Wschód S.A.;C11o;8;22,2;Elektra Obrót S.A.;31.12.2027
+28;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-05, ul. Przemysłowa;21-347;Borówiec;590543246779893665;Dystrybucja Wschód S.A.;C11o;;12,3;Elektra Obrót S.A.;31.12.2027
+29;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-06, os. Słoneczne;21-347;Borówiec;590543665411033922;Dystrybucja Wschód S.A.;C11o;6;19,2;Elektra Obrót S.A.;31.12.2027
+30;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-07, Dąbki – centrum;21-348;Dąbki;590543201636172093;Dystrybucja Wschód S.A.;C11o;8;23,0;Elektra Obrót S.A.;31.12.2027
+31;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-08, Dąbki – kolonia;21-348;Dąbki;5905433305222661127;Dystrybucja Wschód S.A.;C11o;4;10,5;Elektra Obrót S.A.;31.12.2027
+32;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-09, Dąbki – droga gminna nr 104512L;21-348;Dąbki;590543724116785243;Dystrybucja Wschód S.A.;C11o;6;16,5;Elektra Obrót S.A.;31.12.2027
+33;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-10, ul. Leśna;21-349;Kamionka;590543124723005954;Dystrybucja Wschód S.A.;C11o;6;15,6;Elektra Obrót S.A.;31.12.2027
+34;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-11, ul. Polna;21-349;Kamionka;590543051643213452;Dystrybucja Wschód S.A.;;8;22,3;Elektra Obrót S.A.;31.12.2027
+35;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-12, ul. Łąkowa;21-349;Kamionka;590543690950882137;Dystrybucja Wschód S.A.;C11o;4;8,1;Elektra Obrót S.A.;31.12.2027
+36;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-13, Lipniak – centrum;21-347;Lipniak;590543892471728196;Dystrybucja Wschód S.A.;C11o;6;19,6;Elektra Obrót S.A.;31.12.2027
+37;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-14, Lipniak – przystanek PKS;21-347;Lipniak;590543728647602645;Dystrybucja Wschód S.A.;C11o;8;23,8;Elektra Obrót S.A.;31.12.2027
+38;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-15, Zagórze – centrum;21-348;Zagórze;590543351950475568;Dystrybucja Wschód S.A.;C11o;6;19,6;Elektra Obrót S.A.;31.12.2027
+39;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-16, Zagórze – droga powiatowa;21-348;Zagórze;590543351950475568;Dystrybucja Wschód S.A.;C11o;4;13,9;Elektra Obrót S.A.;31.12.2027
+40;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-17, Stawy – centrum;21-349;Stawy;590543776028747673;Dystrybucja Wschód S.A.;C11o;6;17,5;Elektra Obrót S.A.;31.12.2027
+41;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-18, Stawy – kolonia;21-349;Stawy;590543504288283224;Dystrybucja Wschód S.A.;C11o;4;14,3;Elektra Obrót S.A.;31.12.2027
+42;Gmina Borówiec – oświetlenie uliczne;szafka oświetleniowa SO-19, ul. Cmentarna / parking;21-347;Borówiec;590543522646002324;Dystrybucja Wschód S.A.;C11o;6;20,2;Elektra Obrót S.A.;31.12.2027
