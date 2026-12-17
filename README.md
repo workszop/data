@@ -70,7 +70,7 @@ Pliki do ćwiczeń dla handlowców firmy organizującej grupowe zakupy energii i
 
 - [`energetia.zip`](https://raw.githubusercontent.com/workszop/data/main/energetia.zip) - **wszystkie pliki w jednym archiwum**
 - `START_TUTAJ.md` - spis plików: który plik jest do którego zadania
-- `01_bezpieczenstwo/` - sześć dokumentów do klasyfikacji, wykaz PPE do przygotowania, oferta konkurencji, rozmowa do udostępnienia
+- `01_bezpieczenstwo/` - sześć dokumentów do klasyfikacji, wykaz PPE z ukrytymi danymi, mail do anonimizacji, oferta konkurencji, rozmowa do udostępnienia
 - `02_klienci_i_spotkania/` - rozmówcy i obiekcje, trudne maile, transkrypcja i podsumowanie spotkania, lista JST z umowami
 - `03_umowy/` - umowa kompleksowa na gaz, umowa sprzedaży energii, umowa na obsługę w dwóch wersjach, szkic maila do sprawdzenia
 - `04_faktury_i_dane/` - faktury (także zdjęcie), wykaz PPE, zużycie miesięczne, profil 15-minutowy, dane do kalkulatora

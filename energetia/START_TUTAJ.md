@@ -11,8 +11,8 @@
 | Plik / folder | Zawartość i zastosowanie |
 |---|---|
 | `klasyfikacja/` | 6 dokumentów z biurka handlowca – ćwiczenie „Co można wprowadzić i gdzie?” |
+| `wykaz_ppe_do_anonimizacji.xlsx` | Wykaz 15 PPE w Excelu – ćwiczenie „co ukrywa plik Excel?” |
 | `mail_do_anonimizacji.txt` | Mail z gminy do anonimizacji w pii.warsztaty-ai.com – ćwiczenie „przygotuj plik do pracy z AI” |
-| `wykaz_ppe_do_anonimizacji.xlsx` | Materiał dodatkowy: wykaz 15 PPE w Excelu do oczyszczenia przed wysłaniem do AI |
 | `oferta_konkurencji.docx` | Oferta konkurencyjnej grupy zakupowej (polecenie ukryte w dokumencie) |
 | `rozmowa_do_udostepnienia.txt` | Materiał dodatkowy: zapis rozmowy z czatem do sprawdzenia przed wysłaniem linku |
 
