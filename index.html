@@ -503,6 +503,8 @@ const mClose     = document.getElementById("m-close");
 // ─── Helpers ───
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const encPath = p => p.split("/").map(encodeURIComponent).join("/");
+// Download links must stay same-origin: browsers ignore the download attribute on links to RAW and show CSV/TXT instead.
+const dlUrl = p => "/" + encPath(p);
 const fmtSize = n => n < 1024 ? `${n} B` : n < 1024*1024 ? `${Math.round(n/1024)} KB` : `${(n/1024/1024).toFixed(1).replace(".", ",")} MB`;
 const taskFiles = key => ROBIMY[key] || [];
 const taskSize  = key => taskFiles(key).reduce((a, x) => a + x.s, 0);
@@ -543,7 +545,7 @@ function renderSections() {
     sec.innerHTML = `<div class="wrap"><div class="cat-head">
         <h2 class="cat-title">${esc(CAT[catKey].label)}</h2>
         <span class="cat-count">${n} ${pluralFiles(n)}</span>
-        ${CAT[catKey].zip ? `<a class="edu-btn cat-action" href="${RAW + encPath(CAT[catKey].zip)}" download data-zip="${esc(CAT[catKey].zip)}">↓ Pobierz cały pakiet (ZIP)</a>` : ""}
+        ${CAT[catKey].zip ? `<a class="edu-btn cat-action" href="${dlUrl(CAT[catKey].zip)}" download data-zip="${esc(CAT[catKey].zip)}">↓ Pobierz cały pakiet (ZIP)</a>` : ""}
       </div>${CAT[catKey].desc ? `<p class="cat-desc">${esc(CAT[catKey].desc)}</p>` : ""}<div class="grid"></div></div>`;
     const grid = sec.querySelector(".grid");
     if (CAT[catKey].folders) renderFolders(grid, items);
@@ -646,7 +648,8 @@ function openModal(it) {
     mDownload.removeAttribute("href");
   } else {
     mDownload.hidden = false;
-    mDownload.href = RAW + encPath(it.f);
+    mDownload.href = dlUrl(it.f);
+    mDownload.download = baseName(it.f);
   }
   mBody.innerHTML = `<div class="loader">Wczytywanie podglądu…</div>`;
   overlay.classList.add("open");
@@ -825,7 +828,7 @@ async function previewTask(it) {
     html += `<div class="file-row">
       <span class="file-path">${esc(rel)}</span>
       <span class="file-size">${esc(fmtSize(x.s))}</span>
-      <a class="file-dl" href="${RAW + encPath("robimy/" + x.p)}" download="${esc(baseName(x.p))}">Pobierz</a>
+      <a class="file-dl" href="${dlUrl("robimy/" + x.p)}" download="${esc(baseName(x.p))}">Pobierz</a>
     </div>`;
   });
   html += `</div>`;
