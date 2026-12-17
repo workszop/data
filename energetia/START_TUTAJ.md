@@ -14,13 +14,13 @@
 | `mail_do_anonimizacji.txt` | Mail z gminy do anonimizacji w pii.warsztaty-ai.com – ćwiczenie „przygotuj plik do pracy z AI” |
 | `wykaz_ppe_do_anonimizacji.xlsx` | Materiał dodatkowy: wykaz 15 PPE w Excelu do oczyszczenia przed wysłaniem do AI |
 | `oferta_konkurencji.docx` | Oferta konkurencyjnej grupy zakupowej (polecenie ukryte w dokumencie) |
-| `rozmowa_do_udostepnienia.txt` | Zapis rozmowy z czatem do sprawdzenia przed wysłaniem linku |
+| `rozmowa_do_udostepnienia.txt` | Materiał dodatkowy: zapis rozmowy z czatem do sprawdzenia przed wysłaniem linku |
 
 ## 2. `02_klienci_i_spotkania/` – klienci, rozmowy i spotkania
 
 | Plik | Zawartość i zastosowanie |
 |---|---|
-| `rozmowcy_i_obiekcje.md` | Profile rozmówców (wójt, skarbnik, inspektor), 10 obiekcji – materiał do własnego promptu i rozmowy ze skarbnik |
+| `rozmowcy_i_obiekcje.md` | Profile rozmówców (wójt, skarbnik, inspektor), 10 obiekcji – materiał do własnego promptu i rozmowy ze sceptycznym klientem |
 | `maile_klientow.md` | 6 trudnych wiadomości od klientów wraz z blokiem kontekstu |
 | `transkrypcja_spotkanie_borowiec.txt` | Transkrypcja spotkania w **UG** (Urząd Gminy) Borówiec (12.01.2027) |
 | `podsumowanie_spotkania.md` | Szkic podsumowania spotkania do sprawdzenia z transkrypcją |
@@ -42,7 +42,7 @@
 |---|---|
 | `faktury/` | 7 faktur **PDF** + skan **JPG** (oczyszczalnia, **SUW** – Stacja Uzdatniania Wody, Kamionka, **OSP** – Ochotnicza Straż Pożarna Dąbki, oświetlenie zbiorcze, gaz **SP** – Szkoła Podstawowa Borówiec) |
 | `wykaz_ppe_borowiec.xlsx` (`.csv`) | Wykaz 42 PPE od gminy przed przetargiem (arkusz Excel i tabela CSV) |
-| `kalkulator_dane_wejsciowe.xlsx` | Dane wejściowe do kalkulatora budżetu gminy na lata 2028-2029 |
+| `kalkulator_dane_wejsciowe.xlsx` | Założenia do budżetu gminy na energię i gaz 2028-2029 (bez kosztów i formuł: policzy je Twój arkusz) |
 | `zuzycie_miesieczne_2026_borowiec.xlsx` | Miesięczne zużycie energii 42 PPE za 2026 r. |
 | `profil_15min_SUW_2026.csv` | Profil 15-minutowy mocy SUW za 2026 r. (ok. 35 tys. wierszy) |
 
