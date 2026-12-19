@@ -1,6 +1,6 @@
 # Trudne maile od klientów – materiał do ćwiczeń
 
-Sześć prawdziwie brzmiących (fikcyjnych) wiadomości. Pod każdą jest blok **Kontekst (fakty, których AI nie zna)** – to wiedza handlowca. Ćwiczenie: najpierw poproś AI o odpowiedź bez kontekstu, potem z kontekstem; porównaj. Sprawdź, czy AI nie obiecuje rzeczy, których ENERGETIA nie może zrobić.
+Sześć prawdziwie brzmiących (fikcyjnych) wiadomości. Pod każdą jest blok **Kontekst (fakty, których AI nie zna)** – to wiedza handlowca. Ćwiczenie: wklej do czatu samą treść maila (bez bloku Kontekst) i poproś o odpowiedź. Potem dodaj kontekst i porównaj obie odpowiedzi. Nie wgrywaj całego pliku naraz, bo czat od razu zobaczy kontekst. Sprawdź, czy AI nie obiecuje rzeczy, których ENERGETIA nie może zrobić.
 
 ---
 

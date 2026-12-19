@@ -2,7 +2,7 @@
 
 > **Uwaga:** Wszystkie nazwy gmin, osób, firm, numery **PPE** (punkt poboru energii) i **PPG** (punkt poboru gazu), ceny oraz stawki w tym pakiecie są **fikcyjne** i służą wyłącznie do ćwiczeń z **AI** (sztuczna inteligencja). Nie używaj ich jako danych rynkowych.
 >
-> **Data „dziś” w świecie ćwiczeń:** styczeń 2027 r. (klient główny: fikcyjna **Gmina Borówiec**).
+> **Data „dziś” w świecie ćwiczeń:** początek 2027 r. (styczeń–luty) (klient główny: fikcyjna **Gmina Borówiec**).
 
 ---
 
@@ -13,18 +13,18 @@
 | `klasyfikacja/` | 6 dokumentów z biurka handlowca – ćwiczenie „Co można wprowadzić i gdzie?” |
 | `wykaz_ppe_do_anonimizacji.xlsx` | Wykaz 15 PPE w Excelu – ćwiczenie „co ukrywa plik Excel?” |
 | `mail_do_anonimizacji.txt` | Mail z gminy do anonimizacji w pii.warsztaty-ai.com – ćwiczenie „przygotuj plik do pracy z AI” |
-| `oferta_konkurencji.docx` | Oferta konkurencyjnej grupy zakupowej (polecenie ukryte w dokumencie) |
+| `oferta_konkurencji.docx` | Oferta konkurencyjnej grupy zakupowej dla Gminy Borówiec – ćwiczenie „oferta konkurencji” |
 | `rozmowa_do_udostepnienia.txt` | Materiał dodatkowy: zapis rozmowy z czatem do sprawdzenia przed wysłaniem linku |
 
 ## 2. `02_klienci_i_spotkania/` – klienci, rozmowy i spotkania
 
 | Plik | Zawartość i zastosowanie |
 |---|---|
-| `rozmowcy_i_obiekcje.md` | Profile rozmówców (wójt, skarbnik, inspektor), 10 obiekcji – materiał do własnego promptu i rozmowy ze sceptycznym klientem |
+| `rozmowcy_i_obiekcje.md` | Profile rozmówców (wójt, skarbnik, inspektor), 10 obiekcji – materiał do własnych promptów i przygotowania rozmowy |
 | `maile_klientow.md` | 6 trudnych wiadomości od klientów wraz z blokiem kontekstu |
 | `transkrypcja_spotkanie_borowiec.txt` | Transkrypcja spotkania w **UG** (Urząd Gminy) Borówiec (12.01.2027) |
 | `podsumowanie_spotkania.md` | Szkic podsumowania spotkania do sprawdzenia z transkrypcją |
-| `jst_konczace_sie_umowy.csv` | Lista 25 **JST** (jednostka samorządu terytorialnego) z kończącymi się umowami (**CSV** – tabela tekstowa) |
+| `jst_konczace_sie_umowy.csv` | Lista **JST** (jednostka samorządu terytorialnego) z kończącymi się umowami na energię (**CSV** – tabela tekstowa) |
 
 ## 3. `03_umowy/` – analiza i porównanie umów
 
